@@ -32,7 +32,6 @@ module.exports = function page(t, all, rel, files) {
         <div class="screen"><a class="start" href="${src.file ? rel + "video/" + src.file : "https://www.youtube.com/watch?v=" + src.youtube}" ${src.file ? "data-file" : `data-youtube="${src.youtube}"`} data-title="${esc(h)}" aria-label="${esc(t.film.play)}: ${esc(h)}"><img src="${rel}img/${poster}" width="1280" height="720" alt="" loading="lazy"><i>${PLAY}</i></a></div>
         <h3>${esc(h)}</h3><p>${esc(p)}${link ? ` <a href="https://www.youtube.com/watch?v=${link}">${esc(t.film.youtube)}</a>` : ""}</p>
       </article>`;
-  const steps = (list, note) => `<details><summary>${t.get.how}${CARET}</summary><ol>${list.map((s) => `<li>${esc(s)}</li>`).join("")}</ol>${note ? `<p>${esc(note)}</p>` : ""}</details>`;
   const { linux, android } = files, deb = (n) => linux.files.find((f) => f.name === n);
   const also = (n, label) => (deb(n) ? `<li><a href="${deb(n).url}">${label}</a> <small>${mb(deb(n).size)}</small></li>` : "");
 
@@ -157,7 +156,8 @@ ${all.map((o) => `<link rel="alternate" hreflang="${o.lang}" href="${L.SITE + o.
     <div class="ways">
       <article class="web"><h3>${t.get.web[0]}</h3><p>${esc(t.get.web[1])}</p><p><a class="go dark" href="${L.GAME}?lang=${t.lang}">${t.play}</a></p><p class="tip">${esc(t.get.web[2])}</p></article>
       <article><h3>${t.get.android[0]}</h3><p>${esc(t.get.android[1])}</p><p><a class="go dark" href="${L.PLAY_STORE}&amp;hl=${t.lang}">${t.get.store}</a></p><details><summary>${t.get.apk}${CARET}</summary><p><a href="${android.url}">${t.get.android[2]}</a> <small>${mb(android.size)}, ${t.get.version.toLowerCase()} ${android.version}</small></p><ol>${t.get.android[3].map((x) => `<li>${esc(x)}</li>`).join("")}</ol></details></article>
-      <article><h3>${t.get.linux[0]}</h3><p>${esc(t.get.linux[1])}</p><p><a class="go dark" href="${deb("svenska-rallyt-x86_64.AppImage").url}">${t.get.linux[2]}</a></p><p class="tip">${mb(deb("svenska-rallyt-x86_64.AppImage").size)}, ${t.get.version.toLowerCase()} ${linux.version}</p>${steps(t.get.linux[3], t.get.linux[4])}
+      <article><h3>${t.get.linux[0]}</h3><p>${esc(t.get.linux[1])}</p><p><a class="go dark" href="${L.SNAP_STORE}">${t.get.snap}</a></p><p class="tip">${esc(t.get.snapCli)} <code>sudo snap install svenska-rallyt</code></p>
+        <details><summary>${t.get.nosnap}${CARET}</summary><p><a href="${deb("svenska-rallyt-x86_64.AppImage").url}">${t.get.linux[2]}</a> <small>${mb(deb("svenska-rallyt-x86_64.AppImage").size)}, ${t.get.version.toLowerCase()} ${linux.version}</small></p><ol>${t.get.linux[3].map((x) => `<li>${esc(x)}</li>`).join("")}</ol><p>${esc(t.get.linux[4])}</p></details>
         <details><summary>${t.get.other}${CARET}</summary><ul>${also("svenska-rallyt-x86_64.flatpak", "Flatpak")}${also("svenska-rallyt-amd64.snap", "Snap")}</ul><p>${t.get.arm}</p><ul>${also("svenska-rallyt-arm64.AppImage", "AppImage")}${also("svenska-rallyt-aarch64.flatpak", "Flatpak")}${also("svenska-rallyt-arm64.snap", "Snap")}</ul>${deb("SHA256SUMS") ? `<p><a href="${deb("SHA256SUMS").url}">${t.get.sums}</a></p>` : ""}</details></article>
     </div>
   </div>

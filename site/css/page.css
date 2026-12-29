@@ -151,6 +151,7 @@ button, input { font: inherit; color: inherit; }
 .ways article { padding: 26px 24px; border-radius: 16px; background: #fff; }
 .ways h3 + p { margin-block: 8px 18px; }
 .tip { margin-top: 14px; font-size: .92em; }
+.tip code { padding: 2px 6px; border-radius: 6px; background: #0b1d330f; font-size: .95em; overflow-wrap: anywhere; }
 details { margin-top: 14px; border-top: 1px solid #0b1d3326; font-size: .95em; } details + details { margin-top: 0; }
 summary { display: flex; align-items: center; justify-content: space-between; min-height: 48px; cursor: pointer; font-weight: 800; list-style: none; }
 summary::-webkit-details-marker { display: none; }
