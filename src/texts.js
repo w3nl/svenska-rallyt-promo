@@ -41,8 +41,9 @@ const en = {
     h: "Get the game", store: "Get it on Google Play", apk: "Without Google Play", p: "The same game everywhere, in English, Dutch and Swedish.",
     web: ["In your browser", "On a computer, tablet or phone. Nothing to install.", "Windows, Mac, iPhone and Chromebook: open the game, then choose Install in the settings to keep it as an app. It then plays offline too."],
     android: ["Android", "Phones, tablets and Chromebooks with Android 7 or newer.", "Download the APK", ["Open the downloaded file on your phone.", "Android asks whether your browser may install apps. Allow it, this once.", "Tap Install."]],
-    linux: ["Linux", "For 64-bit computers. The AppImage runs on almost every distribution.", "Download the AppImage", ["Right-click the file and open Properties.", "Allow it to run as a program.", "Double-click it."], "A message about FUSE? Start it in a terminal with --appimage-extract-and-run."],
-    how: "How to install it", other: "Other packages", arm: "64-bit ARM, such as a Raspberry Pi", sums: "Checksums (SHA-256)", version: "Version"
+    snap: "Get it from the Snap Store", snapCli: "Or in a terminal:", nosnap: "Without the Snap Store",
+    linux: ["Linux", "For 64-bit computers, also ARM such as a Raspberry Pi. From the Snap Store it keeps itself up to date.", "Download the AppImage (runs on almost every distribution)", ["Right-click the file and open Properties.", "Allow it to run as a program.", "Double-click it."], "A message about FUSE? Start it in a terminal with --appimage-extract-and-run."],
+    other: "Other packages", arm: "64-bit ARM, such as a Raspberry Pi", sums: "Checksums (SHA-256)", version: "Version"
   },
   foot: { source: "Source code", bug: "Report a bug or share an idea", privacy: "Privacy", made: "Free and open source (GPL-3.0). The cars are our own designs; the game is not connected to any car maker." }
 };
@@ -89,8 +90,9 @@ const nl = {
     h: "Haal het spel", store: "Open in Google Play", apk: "Zonder Google Play", p: "Overal hetzelfde spel, in het Nederlands, Engels en Zweeds.",
     web: ["In je browser", "Op een computer, tablet of telefoon. Niets te installeren.", "Windows, Mac, iPhone en Chromebook: open het spel en kies Installeren in de instellingen om het als app te bewaren. Dan speelt het ook offline."],
     android: ["Android", "Telefoons, tablets en Chromebooks met Android 7 of nieuwer.", "Download de APK", ["Open het gedownloade bestand op je telefoon.", "Android vraagt of je browser apps mag installeren. Sta dat voor deze keer toe.", "Tik op Installeren."]],
-    linux: ["Linux", "Voor 64-bits computers. De AppImage werkt op bijna elke distributie.", "Download de AppImage", ["Klik met rechts op het bestand en open Eigenschappen.", "Sta toe dat het als programma wordt uitgevoerd.", "Dubbelklik erop."], "Een melding over FUSE? Start het in een terminal met --appimage-extract-and-run."],
-    how: "Zo installeer je het", other: "Andere pakketten", arm: "64-bits ARM, zoals een Raspberry Pi", sums: "Controlegetallen (SHA-256)", version: "Versie"
+    snap: "Open in de Snap Store", snapCli: "Of in een terminal:", nosnap: "Zonder Snap Store",
+    linux: ["Linux", "Voor 64-bits computers, ook ARM zoals een Raspberry Pi. Uit de Snap Store houdt het zichzelf bij.", "Download de AppImage (werkt op bijna elke distributie)", ["Klik met rechts op het bestand en open Eigenschappen.", "Sta toe dat het als programma wordt uitgevoerd.", "Dubbelklik erop."], "Een melding over FUSE? Start het in een terminal met --appimage-extract-and-run."],
+    other: "Andere pakketten", arm: "64-bits ARM, zoals een Raspberry Pi", sums: "Controlegetallen (SHA-256)", version: "Versie"
   },
   foot: { source: "Broncode", bug: "Meld een fout of deel een idee", privacy: "Privacy", made: "Gratis en open source (GPL-3.0). De auto's zijn eigen ontwerpen; het spel is niet verbonden aan een autofabrikant." }
 };
@@ -137,8 +139,9 @@ const sv = {
     h: "Hämta spelet", store: "Hämta på Google Play", apk: "Utan Google Play", p: "Samma spel överallt, på svenska, engelska och nederländska.",
     web: ["I webbläsaren", "På dator, surfplatta eller mobil. Inget att installera.", "Windows, Mac, iPhone och Chromebook: öppna spelet och välj Installera i inställningarna för att ha det som app. Då går det även att spela offline."],
     android: ["Android", "Mobiler, surfplattor och Chromebooks med Android 7 eller nyare.", "Ladda ner APK-filen", ["Öppna den nedladdade filen på telefonen.", "Android frågar om webbläsaren får installera appar. Tillåt det för den här gången.", "Tryck på Installera."]],
-    linux: ["Linux", "För 64-bitarsdatorer. AppImage fungerar på nästan alla distributioner.", "Ladda ner AppImage", ["Högerklicka på filen och öppna Egenskaper.", "Tillåt att den körs som ett program.", "Dubbelklicka på den."], "Ett meddelande om FUSE? Starta den i en terminal med --appimage-extract-and-run."],
-    how: "Så installerar du", other: "Andra paket", arm: "64-bitars ARM, som en Raspberry Pi", sums: "Kontrollsummor (SHA-256)", version: "Version"
+    snap: "Hämta i Snap Store", snapCli: "Eller i en terminal:", nosnap: "Utan Snap Store",
+    linux: ["Linux", "För 64-bitarsdatorer, även ARM som en Raspberry Pi. Från Snap Store håller det sig uppdaterat.", "Ladda ner AppImage (fungerar på nästan alla distributioner)", ["Högerklicka på filen och öppna Egenskaper.", "Tillåt att den körs som ett program.", "Dubbelklicka på den."], "Ett meddelande om FUSE? Starta den i en terminal med --appimage-extract-and-run."],
+    other: "Andra paket", arm: "64-bitars ARM, som en Raspberry Pi", sums: "Kontrollsummor (SHA-256)", version: "Version"
   },
   foot: { source: "Källkod", bug: "Rapportera ett fel eller dela en idé", privacy: "Integritet", made: "Gratis och öppen källkod (GPL-3.0). Bilarna är egna konstruktioner; spelet har ingen koppling till någon biltillverkare." }
 };
