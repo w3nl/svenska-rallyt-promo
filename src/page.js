@@ -145,11 +145,8 @@ ${all.map((o) => `<link rel="alternate" hreflang="${o.lang}" href="${L.SITE + o.
 <section class="films" id="film">
   <div class="wrap">
     <h2>${esc(t.film.h)}</h2>
-    <div class="reel">
-      ${film("story-film", L.FILM[t.lang], `film-${t.lang}.jpg`, t.film.main, t.film.mainP, L.FILM[t.lang].youtube ? "" : L.STORY)}
-      ${film("trailer", { youtube: L.TRAILER }, "track-jamtland-1600.webp", t.film.second, t.film.secondP)}
-    </div>
-    <p class="aside">${esc(t.film.note)}</p>
+    ${film("story-film", L.FILM[t.lang], `film-${t.lang}.jpg`, t.film.main, t.film.mainP, L.FILM[t.lang].youtube ? "" : L.STORY)}${L.FILM[t.lang].youtube ? `
+    <p class="aside">${esc(t.film.note)}</p>` : ""}
   </div>
 </section>
 

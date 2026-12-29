@@ -35,7 +35,7 @@ const en = {
       ["Play your way", "Keyboard, controller, touch buttons, or steer by tilting your phone."]
     ]
   },
-  film: { h: "See it move", main: "Göteborg vs Trollhättan", mainP: "The story of the two neighbours, in a little over a minute.", second: "Drift classic rally cars across Sweden", secondP: "The first trailer of the game.",
+  film: { h: "See it move", main: "Göteborg vs Trollhättan", mainP: "The story of the two neighbours, in a little over a minute.",
     play: "Play the film", youtube: "Watch on YouTube", note: "Films from YouTube load only when you press play." },
   get: {
     h: "Get the game", store: "Get it on Google Play", apk: "Without Google Play", p: "The same game everywhere, in English, Dutch and Swedish.",
@@ -83,7 +83,7 @@ const nl = {
       ["Speel zoals jij wilt", "Toetsenbord, controller, aanraakknoppen, of stuur door je telefoon te kantelen."]
     ]
   },
-  film: { h: "Zie het bewegen", main: "Göteborg vs Trollhättan", mainP: "Het verhaal van de twee buren, in iets meer dan een minuut.", second: "Drift classic rally cars across Sweden", secondP: "De eerste trailer van het spel, in het Engels.",
+  film: { h: "Zie het bewegen", main: "Göteborg vs Trollhättan", mainP: "Het verhaal van de twee buren, in iets meer dan een minuut.",
     play: "Speel de film af", youtube: "Bekijk op YouTube (Engels)", note: "Films van YouTube laden pas als je op afspelen drukt." },
   get: {
     h: "Haal het spel", store: "Open in Google Play", apk: "Zonder Google Play", p: "Overal hetzelfde spel, in het Nederlands, Engels en Zweeds.",
@@ -131,7 +131,7 @@ const sv = {
       ["Spela som du vill", "Tangentbord, handkontroll, pekknappar, eller styr genom att luta telefonen."]
     ]
   },
-  film: { h: "Se det i rörelse", main: "Göteborg mot Trollhättan", mainP: "Historien om de två grannarna, på drygt en minut.", second: "Drift classic rally cars across Sweden", secondP: "Spelets första trailer, på engelska.",
+  film: { h: "Se det i rörelse", main: "Göteborg mot Trollhättan", mainP: "Historien om de två grannarna, på drygt en minut.",
     play: "Spela filmen", youtube: "Se på YouTube (engelska)", note: "Filmer från YouTube laddas först när du trycker på spela." },
   get: {
     h: "Hämta spelet", store: "Hämta på Google Play", apk: "Utan Google Play", p: "Samma spel överallt, på svenska, engelska och nederländska.",
