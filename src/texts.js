@@ -15,6 +15,12 @@ const en = {
     own: "The cars are our own designs in the spirit of Swedish classics, and each is named after an animal. In a normal race you can drive every one of them from the start." },
   tracks: { h: "All of Sweden is the track", p: "Pick a place on the map. Each has its own road, season and weather, and new ones keep coming.", prev: "Previous track", next: "Next track", map: "Map of Sweden with the tracks",
     sommar: "Summer", host: "Autumn", vinter: "Winter", dag: "day", schemer: "dusk", nacht: "night", list: "All tracks" },
+  facts: {
+    h: "Good to know at the coffee stop", road: ["{km} km", "of road when you drive every track once. Visiting the real places in that order takes some {crow} km, as the crow flies."],
+    pace: ["{slow} or {fast}", "is what those {km} km take at top speed: the first in the old {slowCar}, the second in the {fastCar}."], hour: "{h} h {m} min", min: "{m} min",
+    snow: ["{snow} km", "of it is snow and ice, partly over frozen lakes and a frozen sea."], steep: ["{up} metres", "lie between the lowest and highest point of {steep}. On {flat} it is only {low}."],
+    arvid: ["{arvid} km shorter", "is the rally for Arvid: the stage in his home town is not as long. Gustav has remarked on it."],
+    cups: "Championships by distance", duel: "Neighbours' Rally", winter: "Winter Rally", coast: "Coast Rally", mountain: "Mountain Rally", laps: "laps of" },
   race: {
     h: "Brake before the bend, gas through it", p: "The car slides, and gravel, snow and ice each grip in their own way. A tap on the handbrake brings the tail round.",
     rivals: ["Opponents with a temper", "Up to seven of them, from easy to hard: a daredevil, a tidy one, one who shuts the door. You hear their engines beside you, and every bump leaves a dent."],
@@ -57,6 +63,12 @@ const nl = {
     own: "De auto's zijn eigen ontwerpen in de geest van Zweedse klassiekers, elk genoemd naar een dier. In een gewone race kun je ze vanaf het begin allemaal rijden." },
   tracks: { h: "Heel Zweden is de baan", p: "Kies een plek op de kaart. Elke baan heeft een eigen weg, seizoen en weer, en er komen er steeds bij.", prev: "Vorige baan", next: "Volgende baan", map: "Kaart van Zweden met de banen",
     sommar: "Zomer", host: "Herfst", vinter: "Winter", dag: "dag", schemer: "schemering", nacht: "nacht", list: "Alle banen" },
+  facts: {
+    h: "Leuk voor bij de koffie", road: ["{km} km", "weg, als je elke baan één keer rijdt. De tocht langs de echte plekken is hemelsbreed zo'n {crow} km."],
+    pace: ["{slow} of {fast}", "duren die {km} km op topsnelheid: het eerste in de oude {slowCar}, het tweede in de {fastCar}."], hour: "{h} u {m} min", min: "{m} min",
+    snow: ["{snow} km", "daarvan is sneeuw en ijs, voor een deel over bevroren meren en een bevroren zee."], steep: ["{up} meter", "zit er tussen het laagste en het hoogste punt van {steep}. Op {flat} is dat maar {low}."],
+    arvid: ["{arvid} km korter", "is de rally voor Arvid: de etappe in zijn eigen stad is minder lang. Gustav heeft er al iets van gezegd."],
+    cups: "Kampioenschappen op afstand", duel: "Burenrally", winter: "Winterrally", coast: "Kustrally", mountain: "Bergrally", laps: "ronden van" },
   race: {
     h: "Rem vóór de bocht, gas erdoorheen", p: "De auto glijdt, en grind, sneeuw en ijs hebben elk hun eigen grip. Met een tik op de handrem komt de achterkant om.",
     rivals: ["Tegenstanders met karakter", "Tot zeven stuks, van makkelijk tot moeilijk: een waaghals, een nette, een die de deur dichtgooit. Je hoort hun motor naast je, en elke botsing laat een deuk achter."],
@@ -99,6 +111,12 @@ const sv = {
     own: "Bilarna är egna konstruktioner i andan av svenska klassiker, var och en uppkallad efter ett djur. I ett vanligt lopp kan du köra alla från början." },
   tracks: { h: "Hela Sverige är banan", p: "Välj en plats på kartan. Varje bana har sin egen väg, årstid och sitt väder, och det kommer hela tiden nya.", prev: "Föregående bana", next: "Nästa bana", map: "Sverigekarta med banorna",
     sommar: "Sommar", host: "Höst", vinter: "Vinter", dag: "dag", schemer: "skymning", nacht: "natt", list: "Alla banor" },
+  facts: {
+    h: "Kul att veta till fikat", road: ["{km} km", "väg om du kör varje bana en gång. Resan mellan de riktiga platserna är omkring {crow} km fågelvägen."],
+    pace: ["{slow} eller {fast}", "tar de {km} kilometerna i toppfart: det första i gamla {slowCar}, det andra i {fastCar}."], hour: "{h} tim {m} min", min: "{m} min",
+    snow: ["{snow} km", "av dem är snö och is, delvis över frusna sjöar och ett fruset hav."], steep: ["{up} meter", "skiljer den lägsta och högsta punkten i {steep}. På {flat} är det bara {low}."],
+    arvid: ["{arvid} km kortare", "är rallyt för Arvid: sträckan i hans egen stad är inte lika lång. Gustav har redan påpekat det."],
+    cups: "Mästerskapen efter längd", duel: "Grannrallyt", winter: "Vinterrallyt", coast: "Kustrallyt", mountain: "Fjällrallyt", laps: "varv på" },
   race: {
     h: "Bromsa före kurvan, gasa genom den", p: "Bilen glider, och grus, snö och is har alla sitt eget grepp. Ett lätt tryck på handbromsen får runt bakvagnen.",
     rivals: ["Motståndare med humör", "Upp till sju, från lätt till svår: en våghals, en prydlig, en som stänger dörren. Du hör deras motorer bredvid dig, och varje krock lämnar en buckla."],

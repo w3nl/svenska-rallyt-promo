@@ -2,6 +2,9 @@
  "tracks": [
   {
    "key": "smaland",
+   "km": 2.7,
+   "laps": 3,
+   "up": 20,
    "name": "Småland",
    "desc": {
     "nl": "Bossen, blauwe meren en rode huisjes",
@@ -17,6 +20,9 @@
   },
   {
    "key": "goteborg",
+   "km": 11.3,
+   "laps": 1,
+   "up": 32,
    "name": "Göteborg",
    "desc": {
     "nl": "Havenstad aan zee, een grote hangbrug en de scheren",
@@ -32,6 +38,9 @@
   },
   {
    "key": "trollhattan",
+   "km": 3.2,
+   "laps": 3,
+   "up": 21,
    "name": "Trollhättan",
    "desc": {
     "nl": "Göta älv, sluizen en waterval in de mist",
@@ -47,6 +56,9 @@
   },
   {
    "key": "bohuslan",
+   "km": 8.5,
+   "laps": 1,
+   "up": 24,
    "name": "Bohuslän",
    "desc": {
     "nl": "Herfststorm: golven slaan over de dam naar de ophaalbrug",
@@ -62,6 +74,9 @@
   },
   {
    "key": "dalsland",
+   "km": 11.3,
+   "laps": 1,
+   "up": 31,
    "name": "Dalsland",
    "desc": {
     "nl": "Midzomernacht: over een smalle dam dwars door het meer",
@@ -77,6 +92,9 @@
   },
   {
    "key": "gotakanal",
+   "km": 6.6,
+   "laps": 3,
+   "up": 20,
    "name": "Göta kanal",
    "desc": {
     "nl": "Langs de sluizentrap, over ophaalbruggen en onder het kanaal door",
@@ -92,6 +110,9 @@
   },
   {
    "key": "granna",
+   "km": 9.5,
+   "laps": 1,
+   "up": 84,
    "name": "Gränna",
    "desc": {
     "nl": "Luchtballonnen boven het Vättern en een stadje vol zuurstokken",
@@ -107,6 +128,9 @@
   },
   {
    "key": "osterlen",
+   "km": 11,
+   "laps": 1,
+   "up": 35,
    "name": "Österlen",
    "desc": {
     "nl": "Gele koolzaadvelden, vakwerkboerderijen en de Oostzee",
@@ -122,6 +146,9 @@
   },
   {
    "key": "oland",
+   "km": 9.1,
+   "laps": 1,
+   "up": 19,
    "name": "Öland",
    "desc": {
     "nl": "Over de hoge brug naar het eiland van de molens",
@@ -137,6 +164,9 @@
   },
   {
    "key": "gotland",
+   "km": 2.8,
+   "laps": 3,
+   "up": 12,
    "name": "Gotland",
    "desc": {
     "nl": "Kalksteenkust, raukar en molens",
@@ -152,6 +182,9 @@
   },
   {
    "key": "faro",
+   "km": 7.4,
+   "laps": 1,
+   "up": 7,
    "name": "Fårö",
    "desc": {
     "nl": "Rijd in de mist op je bijrijder, tussen de raukar",
@@ -167,6 +200,9 @@
   },
   {
    "key": "stockholm",
+   "km": 6.5,
+   "laps": 3,
+   "up": 30,
    "name": "Stockholm",
    "desc": {
     "nl": "Kerstavond in de hoofdstad: lichtjes, kades en verse sneeuw",
@@ -182,6 +218,9 @@
   },
   {
    "key": "roslagen",
+   "km": 10.8,
+   "laps": 1,
+   "up": 28,
    "name": "Roslagen",
    "desc": {
     "nl": "Scherenkust, boothuizen en een vuurtoren",
@@ -197,6 +236,9 @@
   },
   {
    "key": "dalarna",
+   "km": 3,
+   "laps": 3,
+   "up": 20,
    "name": "Dalarna",
    "desc": {
     "nl": "Rivierdal met stalen bruggen",
@@ -212,6 +254,9 @@
   },
   {
    "key": "falun",
+   "km": 6.7,
+   "laps": 3,
+   "up": 66,
    "name": "Falun",
    "desc": {
     "nl": "In een spiraal van lampen de kopermijn in",
@@ -227,6 +272,9 @@
   },
   {
    "key": "varmland",
+   "km": 2.7,
+   "laps": 3,
+   "up": 21,
    "name": "Värmland",
    "desc": {
     "nl": "Sneeuw, ijs en bevroren meren",
@@ -242,6 +290,9 @@
   },
   {
    "key": "torsby",
+   "km": 8.4,
+   "laps": 1,
+   "up": 29,
    "name": "Torsby",
    "desc": {
     "nl": "Nachtetappe: sneeuwwallen, kampvuren en fakkels op het ijs",
@@ -257,6 +308,9 @@
   },
   {
    "key": "hogakusten",
+   "km": 2.6,
+   "laps": 3,
+   "up": 29,
    "name": "Höga Kusten",
    "desc": {
     "nl": "Steile kust, tunnels en harde zeewind",
@@ -272,6 +326,9 @@
   },
   {
    "key": "jamtland",
+   "km": 3.3,
+   "laps": 3,
+   "up": 64,
    "name": "Jämtland",
    "desc": {
     "nl": "Fjellen, grindweg en rendieren",
@@ -287,6 +344,9 @@
   },
   {
    "key": "tannforsen",
+   "km": 5.3,
+   "laps": 3,
+   "up": 60,
    "name": "Tännforsen",
    "desc": {
     "nl": "Een grote waterval in de ochtendzon, met regenboog",
@@ -302,6 +362,9 @@
   },
   {
    "key": "stekenjokk",
+   "km": 7.2,
+   "laps": 1,
+   "up": 95,
    "name": "Stekenjokk",
    "desc": {
     "nl": "Bergpas in herfstkleuren",
@@ -317,6 +380,9 @@
   },
   {
    "key": "arjeplog",
+   "km": 10,
+   "laps": 1,
+   "up": 34,
    "name": "Arjeplog",
    "desc": {
     "nl": "Isväg over het meer, sprongen en een bevroren waterval",
@@ -332,6 +398,9 @@
   },
   {
    "key": "haparanda",
+   "km": 9.4,
+   "laps": 1,
+   "up": 20,
    "name": "Haparanda",
    "desc": {
     "nl": "Over de bevroren zee, naast een ijsbreker",
@@ -347,6 +416,9 @@
   },
   {
    "key": "kiruna",
+   "km": 10.2,
+   "laps": 1,
+   "up": 27,
    "name": "Kiruna",
    "desc": {
     "nl": "Race de ertstrein in de winterzon",
@@ -362,6 +434,9 @@
   },
   {
    "key": "abisko",
+   "km": 2.6,
+   "laps": 3,
+   "up": 27,
    "name": "Abisko",
    "desc": {
     "nl": "Poolnacht onder het noorderlicht",
@@ -377,6 +452,9 @@
   },
   {
    "key": "riksgransen",
+   "km": 11.2,
+   "laps": 1,
+   "up": 72,
    "name": "Riksgränsen",
    "desc": {
     "nl": "Middernachtzon tussen metershoge sneeuwmuren",
@@ -668,5 +746,39 @@
     }
    }
   }
- ]
+ ],
+ "facts": {
+  "km": 183,
+  "crow": 3900,
+  "slow": {
+   "name": "Groda",
+   "minutes": 105
+  },
+  "fast": {
+   "name": "Kungsfiskare",
+   "minutes": 34
+  },
+  "steep": "stekenjokk",
+  "flat": "faro",
+  "snow": 50,
+  "arvid": 1.7,
+  "cups": [
+   {
+    "key": "duel",
+    "km": 125
+   },
+   {
+    "key": "winter",
+    "km": 51
+   },
+   {
+    "key": "coast",
+    "km": 47
+   },
+   {
+    "key": "mountain",
+    "km": 41
+   }
+  ]
+ }
 }

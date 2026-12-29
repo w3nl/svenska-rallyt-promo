@@ -1,5 +1,5 @@
 // The page itself, as one HTML document per language. t: its texts (texts.js), rel: the way back to the top folder.
-const L = require("./links.js"), { tracks, duel } = require("./game.json"), SE = require("./sweden.json");
+const L = require("./links.js"), { tracks, duel, facts } = require("./game.json"), SE = require("./sweden.json");
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const fill = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k]);
 const data = (o) => JSON.stringify(o).replace(/</g, "\\u003c");
@@ -11,9 +11,16 @@ module.exports = function page(t, all, rel, files) {
   const at = L.SITE + t.path, num = (n) => String(n).replace(".", t.lang === "en" ? "." : ","), mb = (n) => `${Math.round(n / 1e6)} MB`;
   // the pictures come in two widths
   const img = (name, alt, sizes, more = "") => `<img src="${rel}img/${name}-1600.webp" srcset="${rel}img/${name}-800.webp 800w, ${rel}img/${name}-1600.webp 1600w" sizes="${sizes}" width="1600" height="900" alt="${esc(alt)}" ${more}>`;
-  const mood = (x) => `${t.tracks[x.season]}, ${t.tracks[x.time]}`;
+  const mood = (x) => `${t.tracks[x.season]}, ${t.tracks[x.time]}, ${x.laps > 1 ? `${x.laps} ${t.facts.laps} ` : ""}${num(x.km)} km`;
   const spot = ([lat, lon]) => [((lon - SE.lon) * SE.squeeze * SE.k).toFixed(1), ((SE.lat - lat) * SE.k).toFixed(1)];
   const first = tracks[0], place = (k) => tracks.find((x) => x.key === k).name;
+
+  const track = (k) => tracks.find((x) => x.key === k), F = t.facts, clock = (m) => (m < 60 ? fill(F.min, { m }) : fill(F.hour, { h: Math.floor(m / 60), m: m % 60 }));
+  const known = {
+    km: facts.km, crow: facts.crow.toLocaleString(t.lang === "en" ? "en-GB" : t.lang === "nl" ? "nl-NL" : "sv-SE"), slow: clock(facts.slow.minutes), fast: clock(facts.fast.minutes), slowCar: facts.slow.name, fastCar: facts.fast.name,
+    snow: facts.snow, up: track(facts.steep).up, low: track(facts.flat).up, steep: place(facts.steep), flat: place(facts.flat), arvid: num(facts.arvid)
+  };
+  const most = Math.max(...facts.cups.map((c) => c.km));
 
   const driver = (who, town, c) => `<div class="driver ${who}" data-who="${who}">
         <p class="who">${who === "gustav" ? "Gustav" : "Arvid"}, ${town}</p>
@@ -115,6 +122,12 @@ ${all.map((o) => `<link rel="alternate" hreflang="${o.lang}" href="${L.SITE + o.
         <p class="step" hidden><button type="button" data-step="-1" aria-label="${esc(t.tracks.prev)}">${ARROW(-1)}</button><button type="button" data-step="1" aria-label="${esc(t.tracks.next)}">${ARROW(1)}</button></p>
         <ul class="places" aria-label="${esc(t.tracks.list)}">${tracks.map((x) => `<li><a href="${rel}img/track-${x.key}-1600.webp" data-key="${x.key}"${x === first ? ' aria-current="true"' : ""}>${esc(x.name)}</a></li>`).join("")}</ul>
       </div>
+    </div>
+    <div class="facts">
+      <h3>${esc(F.h)}</h3>
+      <ul>${["road", "pace", "snow", "steep", "arvid"].map((k) => `<li><b>${esc(fill(F[k][0], known))}</b> ${esc(fill(F[k][1], known))}</li>`).join("")}</ul>
+      <h4>${esc(F.cups)}</h4>
+      <dl>${facts.cups.map((c) => `<div><dt>${esc(F[c.key])}</dt><dd style="--k:${(c.km / most).toFixed(3)}"><i></i>${c.km} km</dd></div>`).join("")}</dl>
     </div>
   </div>
 </section>

@@ -17,7 +17,7 @@ npm run releases # look up the game's newest Linux and Android release
 | `src/texts.js` | every text, in three languages |
 | `src/links.js` | the addresses: game, films, Google Play |
 | `src/page.js` | the page |
-| `src/game.json` | tracks and cars, taken from the game by `tools/data.js` |
+| `src/game.json` | tracks, cars and the facts under the map, taken from the game by `tools/data.js` |
 | `src/releases.json` | the downloads; the workflow looks them up again at every build |
 | `site/` | styles, script, fonts, pictures and films |
 
