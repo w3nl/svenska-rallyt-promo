@@ -1,0 +1,127 @@
+// Every text of the page, in the game's three languages. A new text goes in all three (npm test checks it).
+const en = {
+  lang: "en", name: "English", path: "", title: "Svenska Rallyt: a free rally game through Sweden",
+  description: "Two neighbours, two car towns, one rally through Sweden. A free 3D rally game for your browser, Android and Linux, with no ads and no account.",
+  menu: { story: "The neighbours", tracks: "Tracks", race: "Racing", film: "Film", download: "Download" }, langs: "Language", skip: "Skip to the page",
+  play: "Play now", playIn: "Play in your browser", download: "Download", watch: "Watch the film", pause: "Pause the background film", resume: "Play the background film",
+  tagline: "Two neighbours, two car towns, one rally through Sweden.", free: "Free. No ads, no account, nothing to buy.",
+  story: {
+    h: "It started over a fence in Småland", alt: "Two neighbours argue over the fence between a red and a yellow house, each with his own car on the drive and a cat in the middle",
+    gustav: "swears by the cars of Göteborg. Big, square and built to last, as he will gladly tell you.",
+    arvid: "swears by the cars of Trollhättan. Turbos, odd shapes and an answer to everything Gustav says.",
+    p: "When one buys a new car, the other gets an even newer one. After years of arguing they settle it on the road, all the way to the far north. Pick a town and drive as its neighbour. Who wins is up to you."
+  },
+  duel: { h: "A newer car on every stage", p: "Drag through the years, from {from} to {to}.", stage: "Stage", animal: (a) => `Swedish for ${a}`, top: "km/h", to100: "s to 100", both: "{a} and {b} side by side in {place}", years: "Stage of the neighbours' rally",
+    own: "The cars are our own designs in the spirit of Swedish classics, and each is named after an animal. In a normal race you can drive every one of them from the start." },
+  tracks: { h: "All of Sweden is the track", p: "Pick a place on the map. Each has its own road, season and weather, and new ones keep coming.", prev: "Previous track", next: "Next track", map: "Map of Sweden with the tracks",
+    sommar: "Summer", host: "Autumn", vinter: "Winter", dag: "day", schemer: "dusk", nacht: "night", list: "All tracks" },
+  race: {
+    h: "Brake before the bend, gas through it", p: "The car slides, and gravel, snow and ice each grip in their own way. A tap on the handbrake brings the tail round.",
+    rivals: ["Opponents with a temper", "Up to seven of them, from easy to hard: a daredevil, a tidy one, one who shuts the door. You hear their engines beside you, and every bump leaves a dent."],
+    garage: ["Points buy parts, money never does", "Every race you finish earns points for tyres, tuning, paint and a roof rack. Or a Christmas tree with lights."],
+    rivalsAlt: "A race in Småland: five cars ahead on a forest road", garageAlt: "The garage, with upgrades for a small red rally car",
+    more: [
+      ["Race your friends", "Share a link and race live, phone against computer. The game connects you directly, without a game server."],
+      ["Listen to your co-driver", "“Left 3, into hairpin right, jump!” In the mist of Fårö he is all you have."],
+      ["Beat your own ghost", "Your best race drives along as a see-through car. Send it to a friend as a link and dare them to beat it."],
+      ["Drive a championship", "The Neighbours' Rally, or a winter, coast or mountain rally. The damage comes along to the next stage."],
+      ["Look around", "Moose cross the road, crowds cheer behind straw bales, and an icebreaker sails past while you race over the sea."],
+      ["Play your way", "Keyboard, controller, touch buttons, or steer by tilting your phone."]
+    ]
+  },
+  film: { h: "See it move", main: "Göteborg vs Trollhättan", mainP: "The story of the two neighbours, in a little over a minute.", second: "Drift classic rally cars across Sweden", secondP: "The first trailer of the game.",
+    play: "Play the film", youtube: "Watch on YouTube", note: "Films from YouTube load only when you press play." },
+  get: {
+    h: "Get the game", store: "Get it on Google Play", apk: "Without Google Play", p: "The same game everywhere, in English, Dutch and Swedish.",
+    web: ["In your browser", "On a computer, tablet or phone. Nothing to install.", "Windows, Mac, iPhone and Chromebook: open the game, then choose Install in the settings to keep it as an app. It then plays offline too."],
+    android: ["Android", "Phones, tablets and Chromebooks with Android 7 or newer.", "Download the APK", ["Open the downloaded file on your phone.", "Android asks whether your browser may install apps. Allow it, this once.", "Tap Install."]],
+    linux: ["Linux", "For 64-bit computers. The AppImage runs on almost every distribution.", "Download the AppImage", ["Right-click the file and open Properties.", "Allow it to run as a program.", "Double-click it."], "A message about FUSE? Start it in a terminal with --appimage-extract-and-run."],
+    how: "How to install it", other: "Other packages", arm: "64-bit ARM, such as a Raspberry Pi", sums: "Checksums (SHA-256)", version: "Version"
+  },
+  foot: { source: "Source code", bug: "Report a bug or share an idea", privacy: "Privacy", made: "Free and open source (GPL-3.0). The cars are our own designs; the game is not connected to any car maker." }
+};
+
+const nl = {
+  lang: "nl", name: "Nederlands", path: "nl/", title: "Svenska Rallyt: een gratis rallyspel door Zweden",
+  description: "Twee buren, twee autosteden, één rally door Zweden. Een gratis 3D-rallyspel voor je browser, Android en Linux, zonder reclame en zonder account.",
+  menu: { story: "De buren", tracks: "Banen", race: "Racen", film: "Film", download: "Downloaden" }, langs: "Taal", skip: "Naar de inhoud",
+  play: "Speel nu", playIn: "Speel in je browser", download: "Downloaden", watch: "Bekijk de film", pause: "Zet de achtergrondfilm stil", resume: "Speel de achtergrondfilm af",
+  tagline: "Twee buren, twee autosteden, één rally door Zweden.", free: "Gratis. Geen reclame, geen account, niets te koop.",
+  story: {
+    h: "Het begon bij een hek in Småland", alt: "Twee buren kibbelen over het hek tussen een rood en een geel huis, elk met zijn eigen auto op de oprit en een kat ertussen",
+    gustav: "zweert bij auto's uit Göteborg. Groot, vierkant en gebouwd voor het leven, zoals hij je graag vertelt.",
+    arvid: "zweert bij auto's uit Trollhättan. Turbo's, eigenwijze vormen en een antwoord op alles wat Gustav zegt.",
+    p: "Koopt de een een nieuwe auto, dan haalt de ander een nóg nieuwere. Na jaren ruzie maken ze het uit op de weg, tot in het hoge noorden. Kies een stad en rijd als die buurman. Wie er wint, beslis jij."
+  },
+  duel: { h: "Elke etappe een nieuwere auto", p: "Sleep door de jaren, van {from} tot {to}.", stage: "Etappe", animal: (a) => `Zweeds voor ${a}`, top: "km/u", to100: "s naar 100", both: "{a} en {b} naast elkaar in {place}", years: "Etappe van de burenrally",
+    own: "De auto's zijn eigen ontwerpen in de geest van Zweedse klassiekers, elk genoemd naar een dier. In een gewone race kun je ze vanaf het begin allemaal rijden." },
+  tracks: { h: "Heel Zweden is de baan", p: "Kies een plek op de kaart. Elke baan heeft een eigen weg, seizoen en weer, en er komen er steeds bij.", prev: "Vorige baan", next: "Volgende baan", map: "Kaart van Zweden met de banen",
+    sommar: "Zomer", host: "Herfst", vinter: "Winter", dag: "dag", schemer: "schemering", nacht: "nacht", list: "Alle banen" },
+  race: {
+    h: "Rem vóór de bocht, gas erdoorheen", p: "De auto glijdt, en grind, sneeuw en ijs hebben elk hun eigen grip. Met een tik op de handrem komt de achterkant om.",
+    rivals: ["Tegenstanders met karakter", "Tot zeven stuks, van makkelijk tot moeilijk: een waaghals, een nette, een die de deur dichtgooit. Je hoort hun motor naast je, en elke botsing laat een deuk achter."],
+    garage: ["Onderdelen koop je met punten, nooit met geld", "Elke race die je uitrijdt levert punten op voor banden, tuning, lak en een dakrek. Of een kerstboom met lampjes."],
+    rivalsAlt: "Een race in Småland: vijf auto's voor je op een bosweg", garageAlt: "De garage, met upgrades voor een kleine rode rallyauto",
+    more: [
+      ["Race tegen je vrienden", "Deel een link en race live, telefoon tegen computer. Het spel verbindt jullie rechtstreeks, zonder spelserver."],
+      ["Luister naar je bijrijder", "‘Links 3, dan haarspeld rechts, sprong!’ In de mist van Fårö is hij alles wat je hebt."],
+      ["Versla je eigen spookauto", "Je beste race rijdt mee als doorzichtige auto. Stuur hem als link naar een vriend en daag die uit."],
+      ["Rijd een kampioenschap", "De burenrally, of een winter-, kust- of bergrally. De schade gaat mee naar de volgende etappe."],
+      ["Kijk om je heen", "Elanden steken over, publiek juicht achter strobalen, en een ijsbreker vaart langs terwijl jij over de zee racet."],
+      ["Speel zoals jij wilt", "Toetsenbord, controller, aanraakknoppen, of stuur door je telefoon te kantelen."]
+    ]
+  },
+  film: { h: "Zie het bewegen", main: "Göteborg vs Trollhättan", mainP: "Het verhaal van de twee buren, in iets meer dan een minuut.", second: "Drift classic rally cars across Sweden", secondP: "De eerste trailer van het spel, in het Engels.",
+    play: "Speel de film af", youtube: "Bekijk op YouTube (Engels)", note: "Films van YouTube laden pas als je op afspelen drukt." },
+  get: {
+    h: "Haal het spel", store: "Open in Google Play", apk: "Zonder Google Play", p: "Overal hetzelfde spel, in het Nederlands, Engels en Zweeds.",
+    web: ["In je browser", "Op een computer, tablet of telefoon. Niets te installeren.", "Windows, Mac, iPhone en Chromebook: open het spel en kies Installeren in de instellingen om het als app te bewaren. Dan speelt het ook offline."],
+    android: ["Android", "Telefoons, tablets en Chromebooks met Android 7 of nieuwer.", "Download de APK", ["Open het gedownloade bestand op je telefoon.", "Android vraagt of je browser apps mag installeren. Sta dat voor deze keer toe.", "Tik op Installeren."]],
+    linux: ["Linux", "Voor 64-bits computers. De AppImage werkt op bijna elke distributie.", "Download de AppImage", ["Klik met rechts op het bestand en open Eigenschappen.", "Sta toe dat het als programma wordt uitgevoerd.", "Dubbelklik erop."], "Een melding over FUSE? Start het in een terminal met --appimage-extract-and-run."],
+    how: "Zo installeer je het", other: "Andere pakketten", arm: "64-bits ARM, zoals een Raspberry Pi", sums: "Controlegetallen (SHA-256)", version: "Versie"
+  },
+  foot: { source: "Broncode", bug: "Meld een fout of deel een idee", privacy: "Privacy", made: "Gratis en open source (GPL-3.0). De auto's zijn eigen ontwerpen; het spel is niet verbonden aan een autofabrikant." }
+};
+
+const sv = {
+  lang: "sv", name: "Svenska", path: "sv/", title: "Svenska Rallyt: ett gratis rallyspel genom Sverige",
+  description: "Två grannar, två bilstäder, ett rally genom Sverige. Ett gratis rallyspel i 3D för webbläsaren, Android och Linux, utan reklam och utan konto.",
+  menu: { story: "Grannarna", tracks: "Banor", race: "Körning", film: "Film", download: "Ladda ner" }, langs: "Språk", skip: "Till innehållet",
+  play: "Spela nu", playIn: "Spela i webbläsaren", download: "Ladda ner", watch: "Se filmen", pause: "Pausa bakgrundsfilmen", resume: "Spela bakgrundsfilmen",
+  tagline: "Två grannar, två bilstäder, ett rally genom Sverige.", free: "Gratis. Ingen reklam, inget konto, inget att köpa.",
+  story: {
+    h: "Det började vid ett staket i Småland", alt: "Två grannar grälar över staketet mellan ett rött och ett gult hus, var och en med sin egen bil på uppfarten och en katt emellan",
+    gustav: "svär vid bilar från Göteborg. Stora, fyrkantiga och byggda för att hålla, som han gärna berättar.",
+    arvid: "svär vid bilar från Trollhättan. Turbo, egensinniga former och ett svar på allt Gustav säger.",
+    p: "Köper den ene en ny bil hämtar den andre en ännu nyare. Efter år av gräl ska det avgöras på vägen, hela vägen upp i norr. Välj en stad och kör som den grannen. Vem som vinner avgör du."
+  },
+  duel: { h: "En nyare bil på varje sträcka", p: "Dra genom åren, från {from} till {to}.", stage: "Sträcka", animal: () => "", top: "km/h", to100: "s till 100", both: "{a} och {b} sida vid sida i {place}", years: "Sträcka i Grannrallyt",
+    own: "Bilarna är egna konstruktioner i andan av svenska klassiker, var och en uppkallad efter ett djur. I ett vanligt lopp kan du köra alla från början." },
+  tracks: { h: "Hela Sverige är banan", p: "Välj en plats på kartan. Varje bana har sin egen väg, årstid och sitt väder, och det kommer hela tiden nya.", prev: "Föregående bana", next: "Nästa bana", map: "Sverigekarta med banorna",
+    sommar: "Sommar", host: "Höst", vinter: "Vinter", dag: "dag", schemer: "skymning", nacht: "natt", list: "Alla banor" },
+  race: {
+    h: "Bromsa före kurvan, gasa genom den", p: "Bilen glider, och grus, snö och is har alla sitt eget grepp. Ett lätt tryck på handbromsen får runt bakvagnen.",
+    rivals: ["Motståndare med humör", "Upp till sju, från lätt till svår: en våghals, en prydlig, en som stänger dörren. Du hör deras motorer bredvid dig, och varje krock lämnar en buckla."],
+    garage: ["Delar köper du för poäng, aldrig för pengar", "Varje lopp du kör klart ger poäng till däck, trimning, lack och takräcke. Eller en julgran med ljus."],
+    rivalsAlt: "Ett lopp i Småland: fem bilar framför dig på en skogsväg", garageAlt: "Garaget, med uppgraderingar till en liten röd rallybil",
+    more: [
+      ["Kör mot dina vänner", "Dela en länk och kör live, mobil mot dator. Spelet kopplar ihop er direkt, utan spelserver."],
+      ["Lyssna på kartläsaren", "”Vänster 3, in i hårnål höger, hopp!” I dimman på Fårö är han allt du har."],
+      ["Slå din egen spökbil", "Ditt bästa lopp kör med som en genomskinlig bil. Skicka det som en länk och utmana en vän."],
+      ["Kör ett mästerskap", "Grannrallyt, eller ett vinter-, kust- eller fjällrally. Skadorna följer med till nästa sträcka."],
+      ["Se dig omkring", "Älgar går över vägen, publiken jublar bakom halmbalar, och en isbrytare passerar medan du kör över havet."],
+      ["Spela som du vill", "Tangentbord, handkontroll, pekknappar, eller styr genom att luta telefonen."]
+    ]
+  },
+  film: { h: "Se det i rörelse", main: "Göteborg mot Trollhättan", mainP: "Historien om de två grannarna, på drygt en minut.", second: "Drift classic rally cars across Sweden", secondP: "Spelets första trailer, på engelska.",
+    play: "Spela filmen", youtube: "Se på YouTube (engelska)", note: "Filmer från YouTube laddas först när du trycker på spela." },
+  get: {
+    h: "Hämta spelet", store: "Hämta på Google Play", apk: "Utan Google Play", p: "Samma spel överallt, på svenska, engelska och nederländska.",
+    web: ["I webbläsaren", "På dator, surfplatta eller mobil. Inget att installera.", "Windows, Mac, iPhone och Chromebook: öppna spelet och välj Installera i inställningarna för att ha det som app. Då går det även att spela offline."],
+    android: ["Android", "Mobiler, surfplattor och Chromebooks med Android 7 eller nyare.", "Ladda ner APK-filen", ["Öppna den nedladdade filen på telefonen.", "Android frågar om webbläsaren får installera appar. Tillåt det för den här gången.", "Tryck på Installera."]],
+    linux: ["Linux", "För 64-bitarsdatorer. AppImage fungerar på nästan alla distributioner.", "Ladda ner AppImage", ["Högerklicka på filen och öppna Egenskaper.", "Tillåt att den körs som ett program.", "Dubbelklicka på den."], "Ett meddelande om FUSE? Starta den i en terminal med --appimage-extract-and-run."],
+    how: "Så installerar du", other: "Andra paket", arm: "64-bitars ARM, som en Raspberry Pi", sums: "Kontrollsummor (SHA-256)", version: "Version"
+  },
+  foot: { source: "Källkod", bug: "Rapportera ett fel eller dela en idé", privacy: "Integritet", made: "Gratis och öppen källkod (GPL-3.0). Bilarna är egna konstruktioner; spelet har ingen koppling till någon biltillverkare." }
+};
+module.exports = { en, nl, sv };

@@ -1,0 +1,62 @@
+# Checks the page on every pull request, and publishes it on GitHub Pages after a push to main and once a day, so the
+# download buttons follow the game's newest release. Settings → Pages → Source: GitHub Actions.
+name: Publish the page
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    permissions:
+      contents: read
+      pages: read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Look up the game's newest releases
+        run: npm run releases
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      # the page's own address, also with a domain of your own (Settings → Pages → Custom domain)
+      - uses: actions/configure-pages@v6
+        id: pages
+        if: github.event_name != 'pull_request'
+        continue-on-error: true
+      - name: Build and check
+        run: npm run check
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ./_site
+
+  deploy:
+    # a private repository has no GitHub Pages on the free plan
+    if: github.event_name != 'pull_request' && !github.event.repository.private
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v5

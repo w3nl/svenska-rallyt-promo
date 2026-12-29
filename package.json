@@ -1,0 +1,14 @@
+{
+  "name": "svenska-rallyt-promo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The promo page of Svenska Rallyt",
+  "license": "GPL-3.0-or-later",
+  "scripts": {
+    "build": "node tools/build.js",
+    "releases": "node tools/releases.js",
+    "check": "node tools/build.js && node tools/check.js",
+    "start": "node tools/build.js && node tools/serve.js"
+  },
+  "engines": { "node": ">=20" }
+}

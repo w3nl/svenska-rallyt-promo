@@ -1,0 +1,672 @@
+{
+ "tracks": [
+  {
+   "key": "smaland",
+   "name": "Småland",
+   "desc": {
+    "nl": "Bossen, blauwe meren en rode huisjes",
+    "en": "Forests, blue lakes and red cottages",
+    "sv": "Skogar, blå sjöar och röda stugor"
+   },
+   "season": "sommar",
+   "time": "dag",
+   "at": [
+    57.1,
+    14.4
+   ]
+  },
+  {
+   "key": "goteborg",
+   "name": "Göteborg",
+   "desc": {
+    "nl": "Havenstad aan zee, een grote hangbrug en de scheren",
+    "en": "A harbour town by the sea, a great suspension bridge and the skerries",
+    "sv": "Hamnstad vid havet, en stor hängbro och skärgård"
+   },
+   "season": "sommar",
+   "time": "schemer",
+   "at": [
+    57.7,
+    11.97
+   ]
+  },
+  {
+   "key": "trollhattan",
+   "name": "Trollhättan",
+   "desc": {
+    "nl": "Göta älv, sluizen en waterval in de mist",
+    "en": "Göta älv, locks and falls in the mist",
+    "sv": "Göta älv, slussar och fall i dimman"
+   },
+   "season": "host",
+   "time": "schemer",
+   "at": [
+    58.28,
+    12.29
+   ]
+  },
+  {
+   "key": "bohuslan",
+   "name": "Bohuslän",
+   "desc": {
+    "nl": "Herfststorm: golven slaan over de dam naar de ophaalbrug",
+    "en": "Autumn storm: waves break over the causeway to the drawbridge",
+    "sv": "Höststorm: vågor slår över vägbanken mot klaffbron"
+   },
+   "season": "host",
+   "time": "nacht",
+   "at": [
+    58.4,
+    11.3
+   ]
+  },
+  {
+   "key": "dalsland",
+   "name": "Dalsland",
+   "desc": {
+    "nl": "Midzomernacht: over een smalle dam dwars door het meer",
+    "en": "Midsummer night: a narrow causeway right across the lake",
+    "sv": "Midsommarnatt: en smal vägbank tvärs över sjön"
+   },
+   "season": "sommar",
+   "time": "schemer",
+   "at": [
+    58.95,
+    12.2
+   ]
+  },
+  {
+   "key": "gotakanal",
+   "name": "Göta kanal",
+   "desc": {
+    "nl": "Langs de sluizentrap, over ophaalbruggen en onder het kanaal door",
+    "en": "Up beside the locks, over lifting bridges and under the canal",
+    "sv": "Längs slusstrappan, över öppningsbara broar och under kanalen"
+   },
+   "season": "sommar",
+   "time": "dag",
+   "at": [
+    58.48,
+    15.53
+   ]
+  },
+  {
+   "key": "granna",
+   "name": "Gränna",
+   "desc": {
+    "nl": "Luchtballonnen boven het Vättern en een stadje vol zuurstokken",
+    "en": "Hot-air balloons over lake Vättern and a town of candy canes",
+    "sv": "Luftballonger över Vättern och polkagrisarnas stad"
+   },
+   "season": "sommar",
+   "time": "dag",
+   "at": [
+    58.02,
+    14.47
+   ]
+  },
+  {
+   "key": "osterlen",
+   "name": "Österlen",
+   "desc": {
+    "nl": "Gele koolzaadvelden, vakwerkboerderijen en de Oostzee",
+    "en": "Yellow rape fields, half-timbered farms and the Baltic",
+    "sv": "Gula rapsfält, korsvirkesgårdar och Östersjön"
+   },
+   "season": "sommar",
+   "time": "dag",
+   "at": [
+    55.55,
+    14.2
+   ]
+  },
+  {
+   "key": "oland",
+   "name": "Öland",
+   "desc": {
+    "nl": "Over de hoge brug naar het eiland van de molens",
+    "en": "Over the high bridge to the island of windmills",
+    "sv": "Över den höga bron till väderkvarnarnas ö"
+   },
+   "season": "sommar",
+   "time": "dag",
+   "at": [
+    56.75,
+    16.65
+   ]
+  },
+  {
+   "key": "gotland",
+   "name": "Gotland",
+   "desc": {
+    "nl": "Kalksteenkust, raukar en molens",
+    "en": "A limestone coast, sea stacks and mills",
+    "sv": "Kalkkust, raukar och väderkvarnar"
+   },
+   "season": "sommar",
+   "time": "schemer",
+   "at": [
+    57.35,
+    18.45
+   ]
+  },
+  {
+   "key": "faro",
+   "name": "Fårö",
+   "desc": {
+    "nl": "Rijd in de mist op je bijrijder, tussen de raukar",
+    "en": "Trust your co-driver in the mist, among the sea stacks",
+    "sv": "Lita på kartläsaren i dimman, bland raukarna"
+   },
+   "season": "sommar",
+   "time": "dag",
+   "at": [
+    57.95,
+    19.2
+   ]
+  },
+  {
+   "key": "stockholm",
+   "name": "Stockholm",
+   "desc": {
+    "nl": "Kerstavond in de hoofdstad: lichtjes, kades en verse sneeuw",
+    "en": "Christmas Eve in the capital: lights, quays and fresh snow",
+    "sv": "Julafton i huvudstaden: ljus, kajer och nysnö"
+   },
+   "season": "vinter",
+   "time": "nacht",
+   "at": [
+    59.33,
+    18.07
+   ]
+  },
+  {
+   "key": "roslagen",
+   "name": "Roslagen",
+   "desc": {
+    "nl": "Scherenkust, boothuizen en een vuurtoren",
+    "en": "Archipelago coast, boathouses and a lighthouse",
+    "sv": "Skärgårdskust, sjöbodar och en fyr"
+   },
+   "season": "sommar",
+   "time": "dag",
+   "at": [
+    59.95,
+    18.75
+   ]
+  },
+  {
+   "key": "dalarna",
+   "name": "Dalarna",
+   "desc": {
+    "nl": "Rivierdal met stalen bruggen",
+    "en": "A river valley with steel bridges",
+    "sv": "Älvdal med stålbroar"
+   },
+   "season": "host",
+   "time": "dag",
+   "at": [
+    60.95,
+    14.6
+   ]
+  },
+  {
+   "key": "falun",
+   "name": "Falun",
+   "desc": {
+    "nl": "In een spiraal van lampen de kopermijn in",
+    "en": "Down a spiral of lamps into the copper mine",
+    "sv": "Ner i koppargruvan längs en spiral av lampor"
+   },
+   "season": "host",
+   "time": "nacht",
+   "at": [
+    60.6,
+    15.63
+   ]
+  },
+  {
+   "key": "varmland",
+   "name": "Värmland",
+   "desc": {
+    "nl": "Sneeuw, ijs en bevroren meren",
+    "en": "Snow, ice and frozen lakes",
+    "sv": "Snö, is och frusna sjöar"
+   },
+   "season": "vinter",
+   "time": "dag",
+   "at": [
+    59.6,
+    13.4
+   ]
+  },
+  {
+   "key": "torsby",
+   "name": "Torsby",
+   "desc": {
+    "nl": "Nachtetappe: sneeuwwallen, kampvuren en fakkels op het ijs",
+    "en": "Night stage: snowbanks, bonfires and torches on the ice",
+    "sv": "Nattsträcka: snövallar, eldar och marschaller på isen"
+   },
+   "season": "vinter",
+   "time": "nacht",
+   "at": [
+    60.14,
+    13
+   ]
+  },
+  {
+   "key": "hogakusten",
+   "name": "Höga Kusten",
+   "desc": {
+    "nl": "Steile kust, tunnels en harde zeewind",
+    "en": "A steep coast, tunnels and a hard sea wind",
+    "sv": "Brant kust, tunnlar och hård havsvind"
+   },
+   "season": "sommar",
+   "time": "dag",
+   "at": [
+    62.95,
+    18.5
+   ]
+  },
+  {
+   "key": "jamtland",
+   "name": "Jämtland",
+   "desc": {
+    "nl": "Fjellen, grindweg en rendieren",
+    "en": "Fells, a gravel road and reindeer",
+    "sv": "Fjäll, grusväg och renar"
+   },
+   "season": "sommar",
+   "time": "dag",
+   "at": [
+    63,
+    13.9
+   ]
+  },
+  {
+   "key": "tannforsen",
+   "name": "Tännforsen",
+   "desc": {
+    "nl": "Een grote waterval in de ochtendzon, met regenboog",
+    "en": "A great waterfall in the morning sun, with a rainbow",
+    "sv": "Ett stort vattenfall i morgonsol, med regnbåge"
+   },
+   "season": "host",
+   "time": "dag",
+   "at": [
+    63.44,
+    12.74
+   ]
+  },
+  {
+   "key": "stekenjokk",
+   "name": "Stekenjokk",
+   "desc": {
+    "nl": "Bergpas in herfstkleuren",
+    "en": "A mountain pass in autumn colours",
+    "sv": "Fjällväg i höstfärger"
+   },
+   "season": "host",
+   "time": "dag",
+   "at": [
+    65.1,
+    14.45
+   ]
+  },
+  {
+   "key": "arjeplog",
+   "name": "Arjeplog",
+   "desc": {
+    "nl": "Isväg over het meer, sprongen en een bevroren waterval",
+    "en": "An ice road over the lake, jumps and a frozen waterfall",
+    "sv": "Isväg över sjön, hopp och ett fruset fall"
+   },
+   "season": "vinter",
+   "time": "schemer",
+   "at": [
+    66.05,
+    17.89
+   ]
+  },
+  {
+   "key": "haparanda",
+   "name": "Haparanda",
+   "desc": {
+    "nl": "Over de bevroren zee, naast een ijsbreker",
+    "en": "Over the frozen sea beside an icebreaker",
+    "sv": "Över det frusna havet bredvid en isbrytare"
+   },
+   "season": "vinter",
+   "time": "schemer",
+   "at": [
+    65.83,
+    24.1
+   ]
+  },
+  {
+   "key": "kiruna",
+   "name": "Kiruna",
+   "desc": {
+    "nl": "Race de ertstrein in de winterzon",
+    "en": "Race the ore train in the winter sun",
+    "sv": "Kör ikapp malmtåget i vintersolen"
+   },
+   "season": "vinter",
+   "time": "dag",
+   "at": [
+    67.86,
+    20.22
+   ]
+  },
+  {
+   "key": "abisko",
+   "name": "Abisko",
+   "desc": {
+    "nl": "Poolnacht onder het noorderlicht",
+    "en": "Polar night under the northern lights",
+    "sv": "Polarnatt under norrskenet"
+   },
+   "season": "vinter",
+   "time": "nacht",
+   "at": [
+    68.35,
+    18.83
+   ]
+  },
+  {
+   "key": "riksgransen",
+   "name": "Riksgränsen",
+   "desc": {
+    "nl": "Middernachtzon tussen metershoge sneeuwmuren",
+    "en": "The midnight sun between towering walls of snow",
+    "sv": "Midnattssol mellan meterhöga snöväggar"
+   },
+   "season": "sommar",
+   "time": "schemer",
+   "at": [
+    68.43,
+    18.13
+   ]
+  }
+ ],
+ "duel": [
+  {
+   "key": "smaland",
+   "gustav": {
+    "name": "Igelkott",
+    "year": 1947,
+    "kmh": 130,
+    "t100": 18,
+    "animal": {
+     "en": "hedgehog",
+     "nl": "egel"
+    }
+   },
+   "arvid": {
+    "name": "Groda",
+    "year": 1950,
+    "kmh": 105,
+    "t100": 32,
+    "animal": {
+     "en": "frog",
+     "nl": "kikker"
+    }
+   }
+  },
+  {
+   "key": "goteborg",
+   "gustav": {
+    "name": "Uggla",
+    "year": 1962,
+    "kmh": 135,
+    "t100": 17,
+    "animal": {
+     "en": "owl",
+     "nl": "uil"
+    }
+   },
+   "arvid": {
+    "name": "Lodjur",
+    "year": 1967,
+    "kmh": 145,
+    "t100": 14.5,
+    "animal": {
+     "en": "lynx",
+     "nl": "lynx"
+    }
+   }
+  },
+  {
+   "key": "gotakanal",
+   "gustav": {
+    "name": "Räv",
+    "year": 1965,
+    "kmh": 175,
+    "t100": 12,
+    "animal": {
+     "en": "fox",
+     "nl": "vos"
+    }
+   },
+   "arvid": {
+    "name": "Mård",
+    "year": 1970,
+    "kmh": 165,
+    "t100": 12.5,
+    "animal": {
+     "en": "marten",
+     "nl": "marter"
+    }
+   }
+  },
+  {
+   "key": "granna",
+   "gustav": {
+    "name": "Fasan",
+    "year": 1973,
+    "kmh": 185,
+    "t100": 9.8,
+    "animal": {
+     "en": "pheasant",
+     "nl": "fazant"
+    }
+   },
+   "arvid": {
+    "name": "Hjort",
+    "year": 1978,
+    "kmh": 198,
+    "t100": 8.9,
+    "animal": {
+     "en": "deer",
+     "nl": "hert"
+    }
+   }
+  },
+  {
+   "key": "osterlen",
+   "gustav": {
+    "name": "Vildsvin",
+    "year": 1985,
+    "kmh": 210,
+    "t100": 8.4,
+    "animal": {
+     "en": "wild boar",
+     "nl": "wild zwijn"
+    }
+   },
+   "arvid": {
+    "name": "Tjäder",
+    "year": 1987,
+    "kmh": 205,
+    "t100": 8.9,
+    "animal": {
+     "en": "capercaillie",
+     "nl": "auerhoen"
+    }
+   }
+  },
+  {
+   "key": "faro",
+   "gustav": {
+    "name": "Örn",
+    "year": 1988,
+    "kmh": 200,
+    "t100": 9.5,
+    "animal": {
+     "en": "eagle",
+     "nl": "arend"
+    }
+   },
+   "arvid": {
+    "name": "Varg",
+    "year": 1990,
+    "kmh": 220,
+    "t100": 8.7,
+    "animal": {
+     "en": "wolf",
+     "nl": "wolf"
+    }
+   }
+  },
+  {
+   "key": "stockholm",
+   "gustav": {
+    "name": "Svan",
+    "year": 1992,
+    "kmh": 230,
+    "t100": 7.6,
+    "animal": {
+     "en": "swan",
+     "nl": "zwaan"
+    }
+   },
+   "arvid": {
+    "name": "Fiskgjuse",
+    "year": 1996,
+    "kmh": 240,
+    "t100": 6.9,
+    "animal": {
+     "en": "osprey",
+     "nl": "visarend"
+    }
+   }
+  },
+  {
+   "key": "falun",
+   "gustav": {
+    "name": "Gulsparv",
+    "year": 1996,
+    "kmh": 250,
+    "t100": 6.9,
+    "animal": {
+     "en": "yellowhammer",
+     "nl": "geelgors"
+    }
+   },
+   "arvid": {
+    "name": "Svala",
+    "year": 1998,
+    "kmh": 240,
+    "t100": 7.2,
+    "animal": {
+     "en": "swallow",
+     "nl": "zwaluw"
+    }
+   }
+  },
+  {
+   "key": "hogakusten",
+   "gustav": {
+    "name": "Bäver",
+    "year": 1998,
+    "kmh": 210,
+    "t100": 8.8,
+    "animal": {
+     "en": "beaver",
+     "nl": "bever"
+    }
+   },
+   "arvid": {
+    "name": "Björn",
+    "year": 1999,
+    "kmh": 270,
+    "t100": 6.2,
+    "animal": {
+     "en": "bear",
+     "nl": "beer"
+    }
+   }
+  },
+  {
+   "key": "arjeplog",
+   "gustav": {
+    "name": "Grönfink",
+    "year": 2010,
+    "kmh": 220,
+    "t100": 8.1,
+    "animal": {
+     "en": "greenfinch",
+     "nl": "groenling"
+    }
+   },
+   "arvid": {
+    "name": "Järv",
+    "year": 2008,
+    "kmh": 250,
+    "t100": 5.9,
+    "animal": {
+     "en": "wolverine",
+     "nl": "veelvraat"
+    }
+   }
+  },
+  {
+   "key": "haparanda",
+   "gustav": {
+    "name": "Ejder",
+    "year": 2011,
+    "kmh": 230,
+    "t100": 7.6,
+    "animal": {
+     "en": "eider",
+     "nl": "eidereend"
+    }
+   },
+   "arvid": {
+    "name": "Säl",
+    "year": 2010,
+    "kmh": 240,
+    "t100": 7.1,
+    "animal": {
+     "en": "seal",
+     "nl": "zeehond"
+    }
+   }
+  },
+  {
+   "key": "riksgransen",
+   "gustav": {
+    "name": "Vessla",
+    "year": 2012,
+    "kmh": 250,
+    "t100": 6.1,
+    "animal": {
+     "en": "weasel",
+     "nl": "wezel"
+    }
+   },
+   "arvid": {
+    "name": "Duvhök",
+    "year": 2011,
+    "kmh": 250,
+    "t100": 6.6,
+    "animal": {
+     "en": "goshawk",
+     "nl": "havik"
+    }
+   }
+  }
+ ]
+}
