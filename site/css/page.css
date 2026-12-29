@@ -115,6 +115,16 @@ button, input { font: inherit; color: inherit; }
 .places a:hover { background: #ffffff1c; }
 .places [aria-current] { background: var(--yellow); color: var(--navy); }
 
+/* facts, and how long each championship is */
+.facts { display: grid; grid-template-columns: 7fr 5fr; gap: 26px clamp(28px, 6vw, 88px); margin-top: clamp(56px, 8vw, 96px); }
+.facts > h3, .facts > ul { grid-column: 1; } .facts > h4, .facts > dl { grid-column: 2; }
+.facts > h3, .facts > h4 { grid-row: 1; align-self: end; margin: 0; } .facts > h4 { font-size: 1.18em; font-weight: 800; }
+.facts ul { list-style: none; } .facts li { padding-block: 14px; border-top: 1px solid #ffffff2e; }
+.facts li b { color: var(--yellow); font-size: 1.3em; line-height: 1.2; }
+.facts dl div { padding-block: 14px; border-top: 1px solid #ffffff2e; }
+.facts dd { display: flex; align-items: center; gap: 12px; margin-top: 4px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.facts dd i { width: calc(var(--k) * (100% - 5em)); height: 12px; border-radius: 6px; background: var(--yellow); }
+
 /* racing */
 .race { background: var(--snow); padding-block: var(--gap); }
 .pair { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(22px, 4vw, 56px); align-items: center; margin-top: 56px; }
@@ -155,6 +165,7 @@ footer p + p { margin-top: 10px; } .links { display: flex; flex-wrap: wrap; gap:
 @media (max-width: 860px) {
   .reel, .pair, .pair.wide { grid-template-columns: 1fr; }
   .pair div:first-child { order: 1; }
+  .facts { grid-template-columns: 1fr; } .facts > * { grid-column: 1 !important; grid-row: auto !important; }
   .ways { grid-template-columns: 1fr; } .more { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 700px) {
