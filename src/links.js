@@ -7,6 +7,5 @@ module.exports = {
   PLAY_STORE: "https://play.google.com/store/apps/details?id=nl.w3nl.svenskarallyt",
   YOUTUBE: "https://www.youtube.com/@w3news",
   FILM: { en: { youtube: "fJFR1GlGtSc" }, nl: { file: "film-nl.mp4" }, sv: { file: "film-sv.mp4" } },
-  STORY: "fJFR1GlGtSc", // the story in English, linked under a film from a file
-  TRAILER: "x9NNJMtpyig"
+  STORY: "fJFR1GlGtSc" // the story in English, linked under a film from a file
 };
