@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Makes the page's pictures in site/img/ from photos/ (tools/photos.js) and the game's own artwork. Needs Pillow.
+"""Makes the page's pictures in site/img/ from photos/ (tools/photos.js and tools/screens.js) and the game's own artwork. Needs Pillow.
    GAME=../svenska-rallyt python3 tools/pictures.py"""
 import os
 from pathlib import Path
@@ -25,6 +25,7 @@ hero = ROOT / "photos" / "loop" / "granna" / "0000.jpg"  # the loop's own first 
 if hero.exists():
     web(hero, "hero")
 for lang in ("en", "nl", "sv"):
-    web(SHOP / "play" / lang / "screenshot-3-opponents.jpg", f"rivals-{lang}")
-    web(SHOP / "play" / lang / "screenshot-4-garage.jpg", f"garage-{lang}")
+    for name in ("rivals", "garage", "own", "trip"):
+        if (ROOT / "photos" / "screens" / f"{name}-{lang}.png").exists():
+            web(ROOT / "photos" / "screens" / f"{name}-{lang}.png", f"{name}-{lang}")
     Image.open(SHOP / "youtube" / f"thumbnail-duel-{lang}.jpg").save(OUT / f"film-{lang}.jpg", quality=84, optimize=True)

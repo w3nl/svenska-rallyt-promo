@@ -12,7 +12,8 @@ const en = {
     p: "When one buys a new car, the other gets an even newer one. After years of arguing they settle it on the road, all the way to the far north. Pick a town and drive as its neighbour. Who wins is up to you."
   },
   duel: { h: "A newer car on every stage", p: "Drag through the years, from {from} to {to}.", stage: "Stage", animal: (a) => `Swedish for ${a}`, top: "km/h", to100: "s to 100", both: "{a} and {b} side by side in {place}", years: "Stage of the neighbours' rally",
-    own: "The cars are our own designs in the spirit of Swedish classics, and each is named after an animal. In a normal race you can drive every one of them from the start." },
+    own: "The cars are our own designs in the spirit of Swedish classics, and each is named after an animal. In a normal race you can drive every one of them from the start.",
+    trip: ["A journey before every stage", "A map shows how far you have come and where the rally goes next. The narrator tells you the way, introduces both cars and has something to say about the neighbours."], tripAlt: "The journey card before the stage in Gränna: a map of Sweden with the route, and both neighbours' cars by a hot-air balloon" },
   tracks: { h: "All of Sweden is the track", p: "Pick a place on the map. Each has its own road, season and weather, and new ones keep coming.", prev: "Previous track", next: "Next track", map: "Map of Sweden with the tracks",
     sommar: "Summer", host: "Autumn", vinter: "Winter", dag: "day", schemer: "dusk", nacht: "night", list: "All tracks" },
   facts: {
@@ -24,15 +25,19 @@ const en = {
   race: {
     h: "Brake before the bend, gas through it", p: "The car slides, and gravel, snow and ice each grip in their own way. A tap on the handbrake brings the tail round.",
     rivals: ["Opponents with a temper", "Up to seven of them, from easy to hard: a daredevil, a tidy one, one who shuts the door. You hear their engines beside you, and every bump leaves a dent."],
-    garage: ["Points buy parts, money never does", "Every race you finish earns points for tyres, tuning, paint and a roof rack. Or a Christmas tree with lights."],
-    rivalsAlt: "A race in Småland: five cars ahead on a forest road", garageAlt: "The garage, with upgrades for a small red rally car",
+    garage: ["Points buy parts, money never does", "Every race you finish earns points for tyres, tuning, paint and a roof rack. Or a Christmas tree with lights. Your own text on the number plate costs nothing."],
+    own: ["Make your own track or car", "Copy the instructions from the game into your AI chat and say what you want: a night stage through the snow, or your grandfather's first car. The game checks the file and you drive it. Send it to a friend and they can drive it too, each on your own.", "Start from one of the game's own"],
+    rivalsAlt: "A race in Småland: opponents ahead on a forest road", garageAlt: "The garage, with upgrades for a small red rally car", ownAlt: "Own tracks and cars in the game, with a home-made green car on a home-made track",
     more: [
       ["Race your friends", "Share a link and race live, phone against computer. The game connects you directly, without a game server."],
-      ["Listen to your co-driver", "“Left 3, into hairpin right, jump!” In the mist of Fårö he is all you have."],
+      ["Listen to your co-driver", "“Left 3, into hairpin right, jump!” In the mist of Fårö that voice is all you have. Pick the one you like; it also works offline."],
       ["Beat your own ghost", "Your best race drives along as a see-through car. Send it to a friend as a link and dare them to beat it."],
       ["Drive a championship", "The Neighbours' Rally, or a winter, coast or mountain rally. The damage comes along to the next stage."],
       ["Look around", "Moose cross the road, crowds cheer behind straw bales, and an icebreaker sails past while you race over the sea."],
-      ["Play your way", "Keyboard, controller, touch buttons, or steer by tilting your phone."]
+      ["Play your way", "Keyboard, controller, touch buttons, or steer by tilting your phone."],
+      ["Hear a fiddle", "Swedish folk music, made by the game itself and never the same twice. A polska in the menu and, if you like, folk rock in the race."],
+      ["Meet who lives there", "Bears, lynxes, arctic foxes and seals: each animal is only where it really lives in Sweden. Most run when they hear you coming."],
+      ["Finished first? Watch the rest", "Follow the friends who still drive, from behind their car or with a camera that flies free."]
     ]
   },
   film: { h: "See it move", main: "Göteborg vs Trollhättan", mainP: "The story of the two neighbours, in a little over a minute.",
@@ -45,7 +50,7 @@ const en = {
     linux: ["Linux", "For 64-bit computers, also ARM such as a Raspberry Pi. From the Snap Store it keeps itself up to date.", "Download the AppImage (runs on almost every distribution)", ["Right-click the file and open Properties.", "Allow it to run as a program.", "Double-click it."], "A message about FUSE? Start it in a terminal with --appimage-extract-and-run."],
     other: "Other packages", arm: "64-bit ARM, such as a Raspberry Pi", sums: "Checksums (SHA-256)", version: "Version"
   },
-  foot: { source: "Source code", bug: "Report a bug or share an idea", privacy: "Privacy", made: "Free and open source (GPL-3.0). The cars are our own designs; the game is not connected to any car maker." }
+  foot: { help: "The game stays free, without ads. Would you like to help or support it?", join: "Join in", source: "Source code", bug: "Report a bug or share an idea", privacy: "Privacy", made: "Free and open source (GPL-3.0). The cars are our own designs; the game is not connected to any car maker." }
 };
 
 const nl = {
@@ -61,7 +66,8 @@ const nl = {
     p: "Koopt de een een nieuwe auto, dan haalt de ander een nóg nieuwere. Na jaren ruzie maken ze het uit op de weg, tot in het hoge noorden. Kies een stad en rijd als die buurman. Wie er wint, beslis jij."
   },
   duel: { h: "Elke etappe een nieuwere auto", p: "Sleep door de jaren, van {from} tot {to}.", stage: "Etappe", animal: (a) => `Zweeds voor ${a}`, top: "km/u", to100: "s naar 100", both: "{a} en {b} naast elkaar in {place}", years: "Etappe van de burenrally",
-    own: "De auto's zijn eigen ontwerpen in de geest van Zweedse klassiekers, elk genoemd naar een dier. In een gewone race kun je ze vanaf het begin allemaal rijden." },
+    own: "De auto's zijn eigen ontwerpen in de geest van Zweedse klassiekers, elk genoemd naar een dier. In een gewone race kun je ze vanaf het begin allemaal rijden.",
+    trip: ["Vóór elke etappe een stukje reis", "Op de kaart zie je hoe ver je bent en waar de rally nu heen gaat. De verteller wijst de weg, stelt beide auto's voor en heeft over de buren ook altijd iets te zeggen."], tripAlt: "De reiskaart vóór de etappe in Gränna: een kaart van Zweden met de route, en de auto's van beide buren bij een luchtballon" },
   tracks: { h: "Heel Zweden is de baan", p: "Kies een plek op de kaart. Elke baan heeft een eigen weg, seizoen en weer, en er komen er steeds bij.", prev: "Vorige baan", next: "Volgende baan", map: "Kaart van Zweden met de banen",
     sommar: "Zomer", host: "Herfst", vinter: "Winter", dag: "dag", schemer: "schemering", nacht: "nacht", list: "Alle banen" },
   facts: {
@@ -73,15 +79,19 @@ const nl = {
   race: {
     h: "Rem vóór de bocht, gas erdoorheen", p: "De auto glijdt, en grind, sneeuw en ijs hebben elk hun eigen grip. Met een tik op de handrem komt de achterkant om.",
     rivals: ["Tegenstanders met karakter", "Tot zeven stuks, van makkelijk tot moeilijk: een waaghals, een nette, een die de deur dichtgooit. Je hoort hun motor naast je, en elke botsing laat een deuk achter."],
-    garage: ["Onderdelen koop je met punten, nooit met geld", "Elke race die je uitrijdt levert punten op voor banden, tuning, lak en een dakrek. Of een kerstboom met lampjes."],
-    rivalsAlt: "Een race in Småland: vijf auto's voor je op een bosweg", garageAlt: "De garage, met upgrades voor een kleine rode rallyauto",
+    garage: ["Onderdelen koop je met punten, nooit met geld", "Elke race die je uitrijdt levert punten op voor banden, tuning, lak en een dakrek. Of een kerstboom met lampjes. Je eigen tekst op het kenteken kost niets."],
+    own: ["Maak je eigen baan of auto", "Kopieer de uitleg uit het spel naar je AI-chat en vertel wat je wilt: een nachtetappe door de sneeuw, of de eerste auto van je opa. Het spel controleert het bestand en jij rijdt ermee. Stuur het naar een vriend en die kan er ook mee rijden, ieder voor zich.", "Begin met een baan of auto uit het spel"],
+    rivalsAlt: "Een race in Småland: tegenstanders voor je op een bosweg", garageAlt: "De garage, met upgrades voor een kleine rode rallyauto", ownAlt: "Eigen banen en auto's in het spel, met een zelfgemaakte groene auto op een zelfgemaakte baan",
     more: [
       ["Race tegen je vrienden", "Deel een link en race live, telefoon tegen computer. Het spel verbindt jullie rechtstreeks, zonder spelserver."],
-      ["Luister naar je bijrijder", "‘Links 3, dan haarspeld rechts, sprong!’ In de mist van Fårö is hij alles wat je hebt."],
+      ["Luister naar je bijrijder", "‘Links 3, dan haarspeld rechts, sprong!’ In de mist van Fårö is die stem alles wat je hebt. Kies wie er praat, ook zonder internet."],
       ["Versla je eigen spookauto", "Je beste race rijdt mee als doorzichtige auto. Stuur hem als link naar een vriend en daag die uit."],
       ["Rijd een kampioenschap", "De burenrally, of een winter-, kust- of bergrally. De schade gaat mee naar de volgende etappe."],
       ["Kijk om je heen", "Elanden steken over, publiek juicht achter strobalen, en een ijsbreker vaart langs terwijl jij over de zee racet."],
-      ["Speel zoals jij wilt", "Toetsenbord, controller, aanraakknoppen, of stuur door je telefoon te kantelen."]
+      ["Speel zoals jij wilt", "Toetsenbord, controller, aanraakknoppen, of stuur door je telefoon te kantelen."],
+      ["Hoor een viool", "Zweedse volksmuziek die het spel zelf maakt, nooit twee keer hetzelfde. Een polska in het menu en, als je wilt, folkrock tijdens de race."],
+      ["Ontmoet wie er woont", "Beren, lynxen, poolvossen en zeehonden: elk dier zie je alleen waar het in Zweden echt leeft. De meeste rennen weg als ze je horen."],
+      ["Als eerste klaar? Kijk mee", "Volg de vrienden die nog rijden, van achter hun auto of met een camera die vrij rondvliegt."]
     ]
   },
   film: { h: "Zie het bewegen", main: "Göteborg vs Trollhättan", mainP: "Het verhaal van de twee buren, in iets meer dan een minuut.",
@@ -94,7 +104,7 @@ const nl = {
     linux: ["Linux", "Voor 64-bits computers, ook ARM zoals een Raspberry Pi. Uit de Snap Store houdt het zichzelf bij.", "Download de AppImage (werkt op bijna elke distributie)", ["Klik met rechts op het bestand en open Eigenschappen.", "Sta toe dat het als programma wordt uitgevoerd.", "Dubbelklik erop."], "Een melding over FUSE? Start het in een terminal met --appimage-extract-and-run."],
     other: "Andere pakketten", arm: "64-bits ARM, zoals een Raspberry Pi", sums: "Controlegetallen (SHA-256)", version: "Versie"
   },
-  foot: { source: "Broncode", bug: "Meld een fout of deel een idee", privacy: "Privacy", made: "Gratis en open source (GPL-3.0). De auto's zijn eigen ontwerpen; het spel is niet verbonden aan een autofabrikant." }
+  foot: { help: "Het spel blijft gratis, zonder reclame. Wil je meehelpen of het steunen?", join: "Doe mee", source: "Broncode", bug: "Meld een fout of deel een idee", privacy: "Privacy", made: "Gratis en open source (GPL-3.0). De auto's zijn eigen ontwerpen; het spel is niet verbonden aan een autofabrikant." }
 };
 
 const sv = {
@@ -110,7 +120,8 @@ const sv = {
     p: "Köper den ene en ny bil hämtar den andre en ännu nyare. Efter år av gräl ska det avgöras på vägen, hela vägen upp i norr. Välj en stad och kör som den grannen. Vem som vinner avgör du."
   },
   duel: { h: "En nyare bil på varje sträcka", p: "Dra genom åren, från {from} till {to}.", stage: "Sträcka", animal: () => "", top: "km/h", to100: "s till 100", both: "{a} och {b} sida vid sida i {place}", years: "Sträcka i Grannrallyt",
-    own: "Bilarna är egna konstruktioner i andan av svenska klassiker, var och en uppkallad efter ett djur. I ett vanligt lopp kan du köra alla från början." },
+    own: "Bilarna är egna konstruktioner i andan av svenska klassiker, var och en uppkallad efter ett djur. I ett vanligt lopp kan du köra alla från början.",
+    trip: ["En resa före varje sträcka", "Kartan visar hur långt du har kommit och vart rallyt går härnäst. Berättaren visar vägen, presenterar båda bilarna och har alltid något att säga om grannarna."], tripAlt: "Resekortet före sträckan i Gränna: en Sverigekarta med vägen, och båda grannarnas bilar vid en luftballong" },
   tracks: { h: "Hela Sverige är banan", p: "Välj en plats på kartan. Varje bana har sin egen väg, årstid och sitt väder, och det kommer hela tiden nya.", prev: "Föregående bana", next: "Nästa bana", map: "Sverigekarta med banorna",
     sommar: "Sommar", host: "Höst", vinter: "Vinter", dag: "dag", schemer: "skymning", nacht: "natt", list: "Alla banor" },
   facts: {
@@ -122,15 +133,19 @@ const sv = {
   race: {
     h: "Bromsa före kurvan, gasa genom den", p: "Bilen glider, och grus, snö och is har alla sitt eget grepp. Ett lätt tryck på handbromsen får runt bakvagnen.",
     rivals: ["Motståndare med humör", "Upp till sju, från lätt till svår: en våghals, en prydlig, en som stänger dörren. Du hör deras motorer bredvid dig, och varje krock lämnar en buckla."],
-    garage: ["Delar köper du för poäng, aldrig för pengar", "Varje lopp du kör klart ger poäng till däck, trimning, lack och takräcke. Eller en julgran med ljus."],
-    rivalsAlt: "Ett lopp i Småland: fem bilar framför dig på en skogsväg", garageAlt: "Garaget, med uppgraderingar till en liten röd rallybil",
+    garage: ["Delar köper du för poäng, aldrig för pengar", "Varje lopp du kör klart ger poäng till däck, trimning, lack och takräcke. Eller en julgran med ljus. Din egen text på nummerplåten kostar ingenting."],
+    own: ["Gör din egen bana eller bil", "Kopiera instruktionerna från spelet till din AI-chatt och berätta vad du vill ha: en nattsträcka genom snön, eller morfars första bil. Spelet kontrollerar filen och sedan kör du. Skicka den till en vän som också kan köra den, var och en för sig.", "Börja med en bana eller bil ur spelet"],
+    rivalsAlt: "Ett lopp i Småland: motståndare framför dig på en skogsväg", garageAlt: "Garaget, med uppgraderingar till en liten röd rallybil", ownAlt: "Egna banor och bilar i spelet, med en hemgjord grön bil på en hemgjord bana",
     more: [
       ["Kör mot dina vänner", "Dela en länk och kör live, mobil mot dator. Spelet kopplar ihop er direkt, utan spelserver."],
-      ["Lyssna på kartläsaren", "”Vänster 3, in i hårnål höger, hopp!” I dimman på Fårö är han allt du har."],
+      ["Lyssna på kartläsaren", "”Vänster 3, in i hårnål höger, hopp!” I dimman på Fårö är den rösten allt du har. Den hörs även utan internet."],
       ["Slå din egen spökbil", "Ditt bästa lopp kör med som en genomskinlig bil. Skicka det som en länk och utmana en vän."],
       ["Kör ett mästerskap", "Grannrallyt, eller ett vinter-, kust- eller fjällrally. Skadorna följer med till nästa sträcka."],
       ["Se dig omkring", "Älgar går över vägen, publiken jublar bakom halmbalar, och en isbrytare passerar medan du kör över havet."],
-      ["Spela som du vill", "Tangentbord, handkontroll, pekknappar, eller styr genom att luta telefonen."]
+      ["Spela som du vill", "Tangentbord, handkontroll, pekknappar, eller styr genom att luta telefonen."],
+      ["Hör en fiol", "Svensk folkmusik som spelet gör själv, aldrig likadan två gånger. En polska i menyn och, om du vill, folkrock under loppet."],
+      ["Möt dem som bor där", "Björnar, lodjur, fjällrävar och sälar: varje djur finns bara där det verkligen lever i Sverige. De flesta springer när de hör dig komma."],
+      ["Först i mål? Titta på resten", "Följ vännerna som fortfarande kör, bakom deras bil eller med en kamera som flyger fritt."]
     ]
   },
   film: { h: "Se det i rörelse", main: "Göteborg mot Trollhättan", mainP: "Historien om de två grannarna, på drygt en minut.",
@@ -143,6 +158,6 @@ const sv = {
     linux: ["Linux", "För 64-bitarsdatorer, även ARM som en Raspberry Pi. Från Snap Store håller det sig uppdaterat.", "Ladda ner AppImage (fungerar på nästan alla distributioner)", ["Högerklicka på filen och öppna Egenskaper.", "Tillåt att den körs som ett program.", "Dubbelklicka på den."], "Ett meddelande om FUSE? Starta den i en terminal med --appimage-extract-and-run."],
     other: "Andra paket", arm: "64-bitars ARM, som en Raspberry Pi", sums: "Kontrollsummor (SHA-256)", version: "Version"
   },
-  foot: { source: "Källkod", bug: "Rapportera ett fel eller dela en idé", privacy: "Integritet", made: "Gratis och öppen källkod (GPL-3.0). Bilarna är egna konstruktioner; spelet har ingen koppling till någon biltillverkare." }
+  foot: { help: "Spelet förblir gratis, utan reklam. Vill du hjälpa till eller stödja det?", join: "Var med", source: "Källkod", bug: "Rapportera ett fel eller dela en idé", privacy: "Integritet", made: "Gratis och öppen källkod (GPL-3.0). Bilarna är egna konstruktioner; spelet har ingen koppling till någon biltillverkare." }
 };
 module.exports = { en, nl, sv };
