@@ -40,7 +40,7 @@ const car = (name) => {
   if (!a) throw new Error(`${name}: say what animal that is in ANIMALS`);
   return { name, year: c.year, kmh: c.kmh, t100: c.t100, animal: { en: a[0], nl: a[1] } };
 };
-const duel = box.CUPS.duel.stages.map((key, k) => ({ key, gustav: car(box.DUEL.goteborg.cars[k]), arvid: car(box.DUEL.trollhattan.cars[k]) }));
+const duel = box.CUPS.duel.stages.map((key, k) => ({ key, rune: car(box.DUEL.goteborg.cars[k]), ove: car(box.DUEL.trollhattan.cars[k]) }));
 
 // The facts under the map
 const sum = (list, f) => list.reduce((n, x) => n + f(x), 0), by = (key) => tracks.find((t) => t.key === key), RAD = Math.PI / 180;
@@ -53,9 +53,9 @@ const facts = {
   km: Math.round(km), crow: Math.round(sum(tracks.slice(1), (t) => crow(tracks[tracks.indexOf(t) - 1].at, t.at)) / 100) * 100,
   slow: pace(cars[0]), fast: pace(cars.at(-1)), steep: high.at(-1).key, flat: high[0].key,
   snow: Math.round(sum(tracks.filter((t) => t.season === "vinter"), (t) => t.km)),
-  arvid: +(run("goteborg") - run("trollhattan")).toFixed(1), // so much shorter is his rally: the stage in his own town
+  ove: +(run("goteborg") - run("trollhattan")).toFixed(1), // so much shorter is his rally: the stage in his own town
   cups: Object.entries(box.CUPS).map(([key, c]) => ({ key, km: Math.round(sum(c.stages, run)) }))
 };
-if (facts.arvid <= 0) throw new Error("Arvid's rally is no longer the shorter one: change that fact in src/texts.js");
+if (facts.ove <= 0) throw new Error("Ove's rally is no longer the shorter one: change that fact in src/texts.js");
 fs.writeFileSync(path.join(__dirname, "..", "src", "game.json"), JSON.stringify({ tracks, duel, facts }, null, 1) + "\n");
 console.log(tracks.length, "tracks,", duel.length, "stages");

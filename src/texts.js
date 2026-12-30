@@ -7,8 +7,8 @@ const en = {
   tagline: "Two neighbours, two car towns, one rally through Sweden.", free: "Free. No ads, no account, nothing to buy.",
   story: {
     h: "It started over a fence in Småland", alt: "Two neighbours argue over the fence between a red and a yellow house, each with his own car on the drive and a cat in the middle",
-    gustav: "swears by the cars of Göteborg. Big, square and built to last, as he will gladly tell you.",
-    arvid: "swears by the cars of Trollhättan. Turbos, odd shapes and an answer to everything Gustav says.",
+    rune: "swears by the cars of Göteborg. Big, square and built to last, as he will gladly tell you.",
+    ove: "swears by the cars of Trollhättan. Turbos, odd shapes and an answer to everything Rune says.",
     p: "When one buys a new car, the other gets an even newer one. After years of arguing they settle it on the road, all the way to the far north. Pick a town and drive as its neighbour. Who wins is up to you."
   },
   duel: { h: "A newer car on every stage", p: "Drag through the years, from {from} to {to}.", stage: "Stage", animal: (a) => `Swedish for ${a}`, top: "km/h", to100: "s to 100", both: "{a} and {b} side by side in {place}", years: "Stage of the neighbours' rally",
@@ -20,7 +20,7 @@ const en = {
     h: "Good to know at the coffee stop", road: ["{km} km", "of road when you drive every track once. Visiting the real places in that order takes some {crow} km, as the crow flies."],
     pace: ["{slow} or {fast}", "is what those {km} km take at top speed: the first in the old {slowCar}, the second in the {fastCar}."], hour: "{h} h {m} min", min: "{m} min",
     snow: ["{snow} km", "of it is snow and ice, partly over frozen lakes and a frozen sea."], steep: ["{up} metres", "lie between the lowest and highest point of {steep}. On {flat} it is only {low}."],
-    arvid: ["{arvid} km shorter", "is the rally for Arvid: the stage in his home town is not as long. Gustav has remarked on it."],
+    ove: ["{ove} km shorter", "is the rally for Ove: the stage in his home town is not as long. Rune has remarked on it."],
     cups: "Championships by distance", duel: "Neighbours' Rally", winter: "Winter Rally", coast: "Coast Rally", mountain: "Mountain Rally", laps: "laps of" },
   race: {
     h: "Brake before the bend, gas through it", p: "The car slides, and gravel, snow and ice each grip in their own way. A tap on the handbrake brings the tail round.",
@@ -61,8 +61,8 @@ const nl = {
   tagline: "Twee buren, twee autosteden, één rally door Zweden.", free: "Gratis. Geen reclame, geen account, niets te koop.",
   story: {
     h: "Het begon bij een hek in Småland", alt: "Twee buren kibbelen over het hek tussen een rood en een geel huis, elk met zijn eigen auto op de oprit en een kat ertussen",
-    gustav: "zweert bij auto's uit Göteborg. Groot, vierkant en gebouwd voor het leven, zoals hij je graag vertelt.",
-    arvid: "zweert bij auto's uit Trollhättan. Turbo's, eigenwijze vormen en een antwoord op alles wat Gustav zegt.",
+    rune: "zweert bij auto's uit Göteborg. Groot, vierkant en gebouwd voor het leven, zoals hij je graag vertelt.",
+    ove: "zweert bij auto's uit Trollhättan. Turbo's, eigenwijze vormen en een antwoord op alles wat Rune zegt.",
     p: "Koopt de een een nieuwe auto, dan haalt de ander een nóg nieuwere. Na jaren ruzie maken ze het uit op de weg, tot in het hoge noorden. Kies een stad en rijd als die buurman. Wie er wint, beslis jij."
   },
   duel: { h: "Elke etappe een nieuwere auto", p: "Sleep door de jaren, van {from} tot {to}.", stage: "Etappe", animal: (a) => `Zweeds voor ${a}`, top: "km/u", to100: "s naar 100", both: "{a} en {b} naast elkaar in {place}", years: "Etappe van de burenrally",
@@ -74,7 +74,7 @@ const nl = {
     h: "Leuk voor bij de koffie", road: ["{km} km", "weg, als je elke baan één keer rijdt. De tocht langs de echte plekken is hemelsbreed zo'n {crow} km."],
     pace: ["{slow} of {fast}", "duren die {km} km op topsnelheid: het eerste in de oude {slowCar}, het tweede in de {fastCar}."], hour: "{h} u {m} min", min: "{m} min",
     snow: ["{snow} km", "daarvan is sneeuw en ijs, voor een deel over bevroren meren en een bevroren zee."], steep: ["{up} meter", "zit er tussen het laagste en het hoogste punt van {steep}. Op {flat} is dat maar {low}."],
-    arvid: ["{arvid} km korter", "is de rally voor Arvid: de etappe in zijn eigen stad is minder lang. Gustav heeft er al iets van gezegd."],
+    ove: ["{ove} km korter", "is de rally voor Ove: de etappe in zijn eigen stad is minder lang. Rune heeft er al iets van gezegd."],
     cups: "Kampioenschappen op afstand", duel: "Burenrally", winter: "Winterrally", coast: "Kustrally", mountain: "Bergrally", laps: "ronden van" },
   race: {
     h: "Rem vóór de bocht, gas erdoorheen", p: "De auto glijdt, en grind, sneeuw en ijs hebben elk hun eigen grip. Met een tik op de handrem komt de achterkant om.",
@@ -115,8 +115,8 @@ const sv = {
   tagline: "Två grannar, två bilstäder, ett rally genom Sverige.", free: "Gratis. Ingen reklam, inget konto, inget att köpa.",
   story: {
     h: "Det började vid ett staket i Småland", alt: "Två grannar grälar över staketet mellan ett rött och ett gult hus, var och en med sin egen bil på uppfarten och en katt emellan",
-    gustav: "svär vid bilar från Göteborg. Stora, fyrkantiga och byggda för att hålla, som han gärna berättar.",
-    arvid: "svär vid bilar från Trollhättan. Turbo, egensinniga former och ett svar på allt Gustav säger.",
+    rune: "svär vid bilar från Göteborg. Stora, fyrkantiga och byggda för att hålla, som han gärna berättar.",
+    ove: "svär vid bilar från Trollhättan. Turbo, egensinniga former och ett svar på allt Rune säger.",
     p: "Köper den ene en ny bil hämtar den andre en ännu nyare. Efter år av gräl ska det avgöras på vägen, hela vägen upp i norr. Välj en stad och kör som den grannen. Vem som vinner avgör du."
   },
   duel: { h: "En nyare bil på varje sträcka", p: "Dra genom åren, från {from} till {to}.", stage: "Sträcka", animal: () => "", top: "km/h", to100: "s till 100", both: "{a} och {b} sida vid sida i {place}", years: "Sträcka i Grannrallyt",
@@ -128,7 +128,7 @@ const sv = {
     h: "Kul att veta till fikat", road: ["{km} km", "väg om du kör varje bana en gång. Resan mellan de riktiga platserna är omkring {crow} km fågelvägen."],
     pace: ["{slow} eller {fast}", "tar de {km} kilometerna i toppfart: det första i gamla {slowCar}, det andra i {fastCar}."], hour: "{h} tim {m} min", min: "{m} min",
     snow: ["{snow} km", "av dem är snö och is, delvis över frusna sjöar och ett fruset hav."], steep: ["{up} meter", "skiljer den lägsta och högsta punkten i {steep}. På {flat} är det bara {low}."],
-    arvid: ["{arvid} km kortare", "är rallyt för Arvid: sträckan i hans egen stad är inte lika lång. Gustav har redan påpekat det."],
+    ove: ["{ove} km kortare", "är rallyt för Ove: sträckan i hans egen stad är inte lika lång. Rune har redan påpekat det."],
     cups: "Mästerskapen efter längd", duel: "Grannrallyt", winter: "Vinterrallyt", coast: "Kustrallyt", mountain: "Fjällrallyt", laps: "varv på" },
   race: {
     h: "Bromsa före kurvan, gasa genom den", p: "Bilen glider, och grus, snö och is har alla sitt eget grepp. Ett lätt tryck på handbromsen får runt bakvagnen.",
