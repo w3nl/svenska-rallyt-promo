@@ -25,9 +25,9 @@ const en = {
   race: {
     h: "Brake before the bend, gas through it", p: "The car slides, and gravel, snow and ice each grip in their own way. A tap on the handbrake brings the tail round.",
     rivals: ["Opponents with a temper", "Up to seven of them, from easy to hard: a daredevil, a tidy one, one who shuts the door. You hear their engines beside you, and every bump leaves a dent."],
-    garage: ["Points buy parts, money never does", "Every race you finish earns points for tyres, tuning, paint and a roof rack. Or a Christmas tree with lights. Your own text on the number plate costs nothing."],
+    garage: ["Points buy parts, money never does", "Every race you finish earns points for tyres, tuning, paint and a roof rack. Or a Christmas tree with lights. Your own text on the number plate costs nothing. Or save up for a caravan: drive calmly, or it sways and turns over."],
     own: ["Make your own track or car", "Copy the instructions from the game into your AI chat and say what you want: a night stage through the snow, or your grandfather's first car. The game checks the file and you drive it. Send it to a friend and they can drive it too, each on your own.", "Start from one of the game's own"],
-    rivalsAlt: "A race in Småland: opponents ahead on a forest road", garageAlt: "The garage, with upgrades for a small red rally car", ownAlt: "Own tracks and cars in the game, with a home-made green car on a home-made track",
+    rivalsAlt: "A race in Småland: opponents ahead on a forest road", garageAlt: "The garage, with upgrades for a small red rally car and a caravan behind it", ownAlt: "Own tracks and cars in the game, with a home-made green car on a home-made track",
     more: [
       ["Race your friends", "Share a link and race live, phone against computer. The game connects you directly, without a game server."],
       ["Listen to your co-driver", "“Left 3, into hairpin right, jump!” In the mist of Fårö that voice is all you have. Pick the one you like; it also works offline."],
@@ -79,9 +79,9 @@ const nl = {
   race: {
     h: "Rem vóór de bocht, gas erdoorheen", p: "De auto glijdt, en grind, sneeuw en ijs hebben elk hun eigen grip. Met een tik op de handrem komt de achterkant om.",
     rivals: ["Tegenstanders met karakter", "Tot zeven stuks, van makkelijk tot moeilijk: een waaghals, een nette, een die de deur dichtgooit. Je hoort hun motor naast je, en elke botsing laat een deuk achter."],
-    garage: ["Onderdelen koop je met punten, nooit met geld", "Elke race die je uitrijdt levert punten op voor banden, tuning, lak en een dakrek. Of een kerstboom met lampjes. Je eigen tekst op het kenteken kost niets."],
+    garage: ["Onderdelen koop je met punten, nooit met geld", "Elke race die je uitrijdt levert punten op voor banden, tuning, lak en een dakrek. Of een kerstboom met lampjes. Je eigen tekst op het kenteken kost niets. Of spaar voor een caravan: rijd rustig, anders gaat hij slingeren en slaat hij om."],
     own: ["Maak je eigen baan of auto", "Kopieer de uitleg uit het spel naar je AI-chat en vertel wat je wilt: een nachtetappe door de sneeuw, of de eerste auto van je opa. Het spel controleert het bestand en jij rijdt ermee. Stuur het naar een vriend en die kan er ook mee rijden, ieder voor zich.", "Begin met een baan of auto uit het spel"],
-    rivalsAlt: "Een race in Småland: tegenstanders voor je op een bosweg", garageAlt: "De garage, met upgrades voor een kleine rode rallyauto", ownAlt: "Eigen banen en auto's in het spel, met een zelfgemaakte groene auto op een zelfgemaakte baan",
+    rivalsAlt: "Een race in Småland: tegenstanders voor je op een bosweg", garageAlt: "De garage, met upgrades voor een kleine rode rallyauto en een caravan erachter", ownAlt: "Eigen banen en auto's in het spel, met een zelfgemaakte groene auto op een zelfgemaakte baan",
     more: [
       ["Race tegen je vrienden", "Deel een link en race live, telefoon tegen computer. Het spel verbindt jullie rechtstreeks, zonder spelserver."],
       ["Luister naar je bijrijder", "‘Links 3, dan haarspeld rechts, sprong!’ In de mist van Fårö is die stem alles wat je hebt. Kies wie er praat, ook zonder internet."],
@@ -133,9 +133,9 @@ const sv = {
   race: {
     h: "Bromsa före kurvan, gasa genom den", p: "Bilen glider, och grus, snö och is har alla sitt eget grepp. Ett lätt tryck på handbromsen får runt bakvagnen.",
     rivals: ["Motståndare med humör", "Upp till sju, från lätt till svår: en våghals, en prydlig, en som stänger dörren. Du hör deras motorer bredvid dig, och varje krock lämnar en buckla."],
-    garage: ["Delar köper du för poäng, aldrig för pengar", "Varje lopp du kör klart ger poäng till däck, trimning, lack och takräcke. Eller en julgran med ljus. Din egen text på nummerplåten kostar ingenting."],
+    garage: ["Delar köper du för poäng, aldrig för pengar", "Varje lopp du kör klart ger poäng till däck, trimning, lack och takräcke. Eller en julgran med ljus. Din egen text på nummerplåten kostar ingenting. Eller spara till en husvagn: kör lugnt, annars börjar den kränga och välter."],
     own: ["Gör din egen bana eller bil", "Kopiera instruktionerna från spelet till din AI-chatt och berätta vad du vill ha: en nattsträcka genom snön, eller morfars första bil. Spelet kontrollerar filen och sedan kör du. Skicka den till en vän som också kan köra den, var och en för sig.", "Börja med en bana eller bil ur spelet"],
-    rivalsAlt: "Ett lopp i Småland: motståndare framför dig på en skogsväg", garageAlt: "Garaget, med uppgraderingar till en liten röd rallybil", ownAlt: "Egna banor och bilar i spelet, med en hemgjord grön bil på en hemgjord bana",
+    rivalsAlt: "Ett lopp i Småland: motståndare framför dig på en skogsväg", garageAlt: "Garaget, med uppgraderingar till en liten röd rallybil och en husvagn bakom", ownAlt: "Egna banor och bilar i spelet, med en hemgjord grön bil på en hemgjord bana",
     more: [
       ["Kör mot dina vänner", "Dela en länk och kör live, mobil mot dator. Spelet kopplar ihop er direkt, utan spelserver."],
       ["Lyssna på kartläsaren", "”Vänster 3, in i hårnål höger, hopp!” I dimman på Fårö är den rösten allt du har. Den hörs även utan internet."],
