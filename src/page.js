@@ -101,6 +101,7 @@ ${all.map((o) => `<link rel="alternate" hreflang="${o.lang}" href="${L.SITE + o.
     </div>
     <div class="years"><span aria-hidden="true">${duel[0].gustav.year}</span><input type="range" min="1" max="${duel.length}" value="1" step="1" aria-label="${esc(t.duel.years)}"><span aria-hidden="true">${duel.at(-1).gustav.year}</span></div>
     <p class="aside">${esc(t.duel.own)}</p>
+    <div class="pair wide"><figure>${img(`trip-${t.lang}`, t.duel.tripAlt, "(min-width: 900px) 760px, 100vw", 'loading="lazy"')}</figure><div><h3>${esc(t.duel.trip[0])}</h3><p>${esc(t.duel.trip[1])}</p></div></div>
   </div>
 </section>
 
@@ -137,6 +138,7 @@ ${all.map((o) => `<link rel="alternate" hreflang="${o.lang}" href="${L.SITE + o.
     <p class="lead">${esc(t.race.p)}</p>
     <div class="pair wide"><figure>${img(`rivals-${t.lang}`, t.race.rivalsAlt, "(min-width: 900px) 760px, 100vw", 'loading="lazy"')}</figure><div><h3>${esc(t.race.rivals[0])}</h3><p>${esc(t.race.rivals[1])}</p></div></div>
     <div class="pair"><div><h3>${esc(t.race.garage[0])}</h3><p>${esc(t.race.garage[1])}</p></div><figure>${img(`garage-${t.lang}`, t.race.garageAlt, "(min-width: 900px) 640px, 100vw", 'loading="lazy"')}</figure></div>
+    <div class="pair wide"><figure>${img(`own-${t.lang}`, t.race.ownAlt, "(min-width: 900px) 760px, 100vw", 'loading="lazy"')}</figure><div><h3>${esc(t.race.own[0])}</h3><p>${esc(t.race.own[1])}</p><p><a href="${L.EXAMPLES}">${esc(t.race.own[2])}</a></p></div></div>
     <dl class="more">${t.race.more.map(([h, p]) => `<div><dt>${esc(h)}</dt><dd>${esc(p)}</dd></div>`).join("")}</dl>
   </div>
 </section>
@@ -166,6 +168,7 @@ ${all.map((o) => `<link rel="alternate" hreflang="${o.lang}" href="${L.SITE + o.
 
 <footer><div class="wrap">
   <p class="links"><a href="${L.REPO}">${t.foot.source}</a><a href="${L.REPO}/issues">${t.foot.bug}</a><a href="${L.GAME}privacy.html">${t.foot.privacy}</a><a href="${L.YOUTUBE}">YouTube</a></p>
+  <p>${esc(t.foot.help)} ${[[t.foot.join, L.JOIN], ...L.SUPPORT].map(([name, to]) => `<a href="${to}">${name}</a>`).join(" · ")}</p>
   <p>${esc(t.foot.made)}</p><p>© 2026 Pieter Wigboldus</p>
 </div></footer>
 <script id="data" type="application/json">${data({

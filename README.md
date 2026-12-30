@@ -29,7 +29,7 @@ npm run releases # look up the game's newest Linux and Android release
 2. *Settings → Pages → Source*: **GitHub Actions**.
 3. *Actions → Publish the page → Run workflow*.
 
-It then stands on <https://w3nl.github.io/svenska-rallyt-promo/>.
+It stands on <https://rallyt.online/>; <https://w3nl.github.io/svenska-rallyt-promo/> leads there.
 
 ### A domain of your own
 
@@ -45,6 +45,7 @@ It then stands on <https://w3nl.github.io/svenska-rallyt-promo/>.
   ```bash
   node tools/data.js                            # tracks and cars; a new track needs its place on the map there
   node tools/photos.js                          # photographs the game, into photos/ (or only: node tools/photos.js kiruna)
+  node tools/screens.js                         # the game's own screens: race, garage, own tracks and cars, journey card
   node tools/loop.js && node tools/loop.js join # the film behind the title
   python3 tools/pictures.py                     # the pictures for the page
   ```
