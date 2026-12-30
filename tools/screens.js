@@ -56,12 +56,12 @@ async function show(name, { own, stage }) {
       await page.goto(base + "manifest.webmanifest");
       await page.evaluate(() => {
         localStorage.setItem("rallyt-extraljus", "off"); localStorage.setItem("rallyt-intro", "1");
-        localStorage.setItem("rallyt-garage", JSON.stringify({ points: 4200, cars: { Lodjur: { engine: 1, tyres: 2, spoiler: 1 } } }));
+        localStorage.setItem("rallyt-garage", JSON.stringify({ points: 4200, cars: { Lodjur: { engine: 1, tyres: 2, caravan: 1 } } }));
         localStorage.setItem("rallyt-settings", JSON.stringify({ quality: "high", autoQuality: false, smooth: false, fps: false, narrator: false, sound: false }));
       });
       await page.goto(base + "?lang=" + lang);
       await page.waitForFunction(() => typeof mode !== "undefined" && mode === "menu" && figures && beasts);
-      await page.evaluate(async () => { const raf = requestAnimationFrame.bind(window); window.requestAnimationFrame = (fn) => (fn === tick ? 0 : raf(fn)); PHOTOS.forEach(surface); await arrived(60000); });
+      await page.evaluate(async () => { const raf = requestAnimationFrame.bind(window); window.requestAnimationFrame = (fn) => (fn === tick ? 0 : raf(fn)); Object.keys(SURFACES).forEach(surface); await arrived(60000); });
       for (const name of ONLY) { await page.evaluate(`(${show})(${JSON.stringify(name)}, ${JSON.stringify({ own: OWN, stage: STAGE })})`); await page.screenshot({ path: path.join(OUT, `${name}-${lang}.png`) }); console.log(name, lang); }
       await page.close();
     }));

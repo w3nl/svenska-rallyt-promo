@@ -36,7 +36,7 @@ async function film(keys) {
     await page.evaluate(() => localStorage.setItem("rallyt-settings", JSON.stringify({ quality: "low", smooth: false })));
     await page.goto(base + "?lang=en");
     await page.waitForFunction(() => mode === "menu" && figures && beasts, null, { timeout: 120000 });
-    await page.evaluate(async () => { requestAnimationFrame = () => 0; SETTINGS.quality = "high"; applyQuality(true); PHOTOS.forEach(surface); await arrived(20000); });
+    await page.evaluate(async () => { requestAnimationFrame = () => 0; SETTINGS.quality = "high"; applyQuality(true); Object.keys(SURFACES).forEach(surface); await arrived(20000); });
     for (const key of keys) {
       const dir = path.join(OUT, key); fs.mkdirSync(dir, { recursive: true });
       await page.evaluate(async ([key, shot, secs]) => {
@@ -44,6 +44,7 @@ async function film(keys) {
         openIntro(null, [Object.assign({ lv: key, secs, cap: "intro1" }, shot)]); introReady(); await arrived(20000); await new Promise((r) => setTimeout(r, 300));
         window.filmed = 0;
         if (shot.boat) canalTime = () => shot.boat + window.filmed / 60;
+        stepTreePics(); // the pictures of the trees in the distance are taken once: not while nothing is drawn
         window.realDraw = renderer.render; renderer.render = () => {};
         for (let i = 0; i < shot.skip * 60; i++) { stepIntro(); render(1, 1 / 60); }
         renderer.render = window.realDraw;

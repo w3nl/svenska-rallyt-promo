@@ -11,7 +11,7 @@ const SHOTS = {
   smaland: { at: 0.31, cam: "front", when: 0.45 },
   varmland: { at: "bridge", lead: 2.4, cam: "front", cars: ["Svan", "Björn"], when: 0.45 },
   jamtland: { at: 0.5, cam: "chase", cars: ["Bäver", "Järv"], when: 0.5 },
-  dalarna: { at: "bridge", lead: 2.2, cam: "front", cars: ["Svan", "Björn"], when: 0.5 },
+  dalarna: { at: 0.35, cam: "chase", cars: ["Svan", "Björn"], when: 0.5 },
   abisko: { at: 0.1, cam: "front", cars: ["Falk", "Hermelin"], when: 0.45 },
   hogakusten: { at: "tunnel", lead: 3, cam: "portal", when: 0.45 },
   gotland: { at: 0.218, cam: "chase", cars: ["Älg", "Varg"], when: 0.5 },
@@ -33,7 +33,7 @@ const SHOTS = {
   haparanda: { at: 0.424, cam: "chase", when: 0.5, ship: 232 },
   riksgransen: { at: 0.522, cam: "chase", when: 0.5 },
   granna: { at: 0.639, cam: "front", when: 0.5 },
-  arjeplog: { at: "jump", lead: 2.4, cam: "side", camAt: 0.62, camOff: 13.5, camUp: 2.6, when: 0.6 }
+  arjeplog: { at: 0.27, cam: "chase", when: 0.5 }
 };
 const STAGES = {
   smaland: { at: 0.31, yaw: 180 },
@@ -77,7 +77,7 @@ function pose(shot) {
     await page.evaluate(() => localStorage.setItem("rallyt-settings", JSON.stringify({ quality: "low", smooth: false })));
     await page.goto(base + "?lang=en");
     await page.waitForFunction(() => mode === "menu" && figures && beasts, null, { timeout: 120000 });
-    await page.evaluate(async () => { requestAnimationFrame = () => 0; SETTINGS.quality = "high"; applyQuality(true); PHOTOS.forEach(surface); await arrived(20000); });
+    await page.evaluate(async () => { requestAnimationFrame = () => 0; SETTINGS.quality = "high"; applyQuality(true); Object.keys(SURFACES).forEach(surface); await arrived(20000); });
     for (const job of keys) {
       const rally = job.startsWith("rally/"), key = job.replace("rally/", "");
       const url = await page.evaluate(async ([key, shot, pose]) => {
@@ -86,6 +86,7 @@ function pose(shot) {
         if (shot.wave) { const u = (shot.at + 0.012) * M, w = surfSpots.reduce((b, w) => (Math.abs(w.i - u) < Math.abs(b.i - u) ? w : b)); surfTime = () => shot.wave - w.ph; }
         if (shot.ship) chanTime = () => shot.ship;
         if (shot.boat) canalTime = () => shot.boat;
+        stepTreePics(); // the pictures of the trees in the distance are taken once: not while nothing is drawn
         const draw = renderer.render; renderer.render = () => {};
         for (let i = 0; i < shot.when * 240; i++) { stepIntro(); render(1, 1 / 60); }
         renderer.render = draw; render(1, 1 / 60); render(1, 0); // twice: pop-up lamps show from the next picture
