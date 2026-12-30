@@ -28,9 +28,9 @@ module.exports = function page(t, all, rel, files) {
         <p class="animal" data-animal${t.lang === "sv" ? " hidden" : ""}>${esc(t.duel.animal(c.animal[t.lang]))}</p>
         <p class="figures"><span><b data-year>${c.year}</b></span><span><b data-kmh>${c.kmh}</b> ${t.duel.top}</span><span><b data-t100>${num(c.t100)}</b> ${t.duel.to100}</span></p>
       </div>`;
-  const film = (id, src, poster, h, p, link) => `<article class="film" id="${id}">
+  const film = (id, src, poster, h, p) => `<article class="film" id="${id}">
         <div class="screen"><a class="start" href="${src.file ? rel + "video/" + src.file : "https://www.youtube.com/watch?v=" + src.youtube}" ${src.file ? "data-file" : `data-youtube="${src.youtube}"`} data-title="${esc(h)}" aria-label="${esc(t.film.play)}: ${esc(h)}"><img src="${rel}img/${poster}" width="1280" height="720" alt="" loading="lazy"><i>${PLAY}</i></a></div>
-        <h3>${esc(h)}</h3><p>${esc(p)}${link ? ` <a href="https://www.youtube.com/watch?v=${link}">${esc(t.film.youtube)}</a>` : ""}</p>
+        <h3>${esc(h)}</h3><p>${esc(p)}</p>
       </article>`;
   const { linux, android } = files, deb = (n) => linux.files.find((f) => f.name === n);
   const also = (n, label) => (deb(n) ? `<li><a href="${deb(n).url}">${label}</a> <small>${mb(deb(n).size)}</small></li>` : "");
@@ -146,7 +146,7 @@ ${all.map((o) => `<link rel="alternate" hreflang="${o.lang}" href="${L.SITE + o.
 <section class="films" id="film">
   <div class="wrap">
     <h2>${esc(t.film.h)}</h2>
-    ${film("story-film", L.FILM[t.lang], `film-${t.lang}.jpg`, t.film.main, t.film.mainP, L.FILM[t.lang].youtube ? "" : L.STORY)}${L.FILM[t.lang].youtube ? `
+    ${film("story-film", L.FILM[t.lang], `film-${t.lang}.jpg`, t.film.main, t.film.mainP)}${L.FILM[t.lang].youtube ? `
     <p class="aside">${esc(t.film.note)}</p>` : ""}
   </div>
 </section>

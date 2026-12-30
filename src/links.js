@@ -10,6 +10,5 @@ module.exports = {
   EXAMPLES: "https://github.com/w3nl/svenska-rallyt/tree/main/examples",
   SUPPORT: [["GitHub Sponsors", "https://github.com/sponsors/w3nl"], ["Patreon", "https://www.patreon.com/w3news"]],
   YOUTUBE: "https://www.youtube.com/@w3news",
-  FILM: { en: { youtube: "fJFR1GlGtSc" }, nl: { file: "film-nl.mp4" }, sv: { file: "film-sv.mp4" } },
-  STORY: "fJFR1GlGtSc" // the story in English, linked under a film from a file
+  FILM: { en: { youtube: "q6yxE9onCv8" }, nl: { youtube: "ZONAvIwhRic" }, sv: { youtube: "0dPqywV8bl4" } }
 };

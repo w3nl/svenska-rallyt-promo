@@ -39,7 +39,7 @@ It stands on <https://rallyt.online/>; <https://w3nl.github.io/svenska-rallyt-pr
 
 ## Keeping it up to date
 
-- **A film on YouTube in Dutch or Swedish:** put its number in `FILM` in `src/links.js` (`{ youtube: "…" }`) and delete the file in `site/video/`.
+- **A new film on YouTube:** put its number in `FILM` in `src/links.js` (`{ youtube: "…" }`). For a language without one, put the film in `site/video/` and use `{ file: "…" }`.
 - **New tracks or cars:** with the game's repository beside this one (or `GAME=/path/to/it`), Playwright, Pillow and ffmpeg:
 
   ```bash

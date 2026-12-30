@@ -41,7 +41,7 @@ const en = {
     ]
   },
   film: { h: "See it move", main: "Göteborg vs Trollhättan", mainP: "The story of the two neighbours, in a little over a minute.",
-    play: "Play the film", youtube: "Watch on YouTube", note: "Films from YouTube load only when you press play." },
+    play: "Play the film", note: "Films from YouTube load only when you press play." },
   get: {
     h: "Get the game", store: "Get it on Google Play", apk: "Without Google Play", p: "The same game everywhere, in English, Dutch and Swedish.",
     web: ["In your browser", "On a computer, tablet or phone. Nothing to install.", "Windows, Mac, iPhone and Chromebook: open the game, then choose Install in the settings to keep it as an app. It then plays offline too."],
@@ -95,7 +95,7 @@ const nl = {
     ]
   },
   film: { h: "Zie het bewegen", main: "Göteborg vs Trollhättan", mainP: "Het verhaal van de twee buren, in iets meer dan een minuut.",
-    play: "Speel de film af", youtube: "Bekijk op YouTube (Engels)", note: "Films van YouTube laden pas als je op afspelen drukt." },
+    play: "Speel de film af", note: "Films van YouTube laden pas als je op afspelen drukt." },
   get: {
     h: "Haal het spel", store: "Open in Google Play", apk: "Zonder Google Play", p: "Overal hetzelfde spel, in het Nederlands, Engels en Zweeds.",
     web: ["In je browser", "Op een computer, tablet of telefoon. Niets te installeren.", "Windows, Mac, iPhone en Chromebook: open het spel en kies Installeren in de instellingen om het als app te bewaren. Dan speelt het ook offline."],
@@ -149,7 +149,7 @@ const sv = {
     ]
   },
   film: { h: "Se det i rörelse", main: "Göteborg mot Trollhättan", mainP: "Historien om de två grannarna, på drygt en minut.",
-    play: "Spela filmen", youtube: "Se på YouTube (engelska)", note: "Filmer från YouTube laddas först när du trycker på spela." },
+    play: "Spela filmen", note: "Filmer från YouTube laddas först när du trycker på spela." },
   get: {
     h: "Hämta spelet", store: "Hämta på Google Play", apk: "Utan Google Play", p: "Samma spel överallt, på svenska, engelska och nederländska.",
     web: ["I webbläsaren", "På dator, surfplatta eller mobil. Inget att installera.", "Windows, Mac, iPhone och Chromebook: öppna spelet och välj Installera i inställningarna för att ha det som app. Då går det även att spela offline."],
