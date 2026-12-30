@@ -20,15 +20,15 @@
   const box = $("#duel"), range = $("input", box), pair = $("[data-pair]", box);
   const stage = () => {
     const n = +range.value, d = D.duel[n - 1];
-    picture(pair, "duel-" + d.key, D.both.replace("{a}", d.gustav.name).replace("{b}", d.arvid.name).replace("{place}", d.place));
+    picture(pair, "duel-" + d.key, D.both.replace("{a}", d.rune.name).replace("{b}", d.ove.name).replace("{place}", d.place));
     $("[data-stage]", box).textContent = n; $("[data-place]", box).textContent = d.place;
-    for (const who of ["gustav", "arvid"]) {
+    for (const who of ["rune", "ove"]) {
       const el = $(`[data-who=${who}]`, box), c = d[who];
       $("[data-car]", el).textContent = c.name; $("[data-animal]", el).textContent = c.animal; $("[data-year]", el).textContent = c.year;
       $("[data-kmh]", el).textContent = c.kmh; $("[data-t100]", el).textContent = D.comma ? String(c.t100).replace(".", ",") : c.t100;
     }
     range.style.setProperty("--k", (n - 1) / (D.duel.length - 1));
-    range.setAttribute("aria-valuetext", `${d.place}: ${d.gustav.name} ${d.gustav.year}, ${d.arvid.name} ${d.arvid.year}`);
+    range.setAttribute("aria-valuetext", `${d.place}: ${d.rune.name} ${d.rune.year}, ${d.ove.name} ${d.ove.year}`);
     if (D.duel[n]) fetchSoon("duel-" + D.duel[n].key, pair.sizes);
   };
   range.value = 1; range.addEventListener("input", stage);

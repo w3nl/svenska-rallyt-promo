@@ -472,7 +472,7 @@
  "duel": [
   {
    "key": "smaland",
-   "gustav": {
+   "rune": {
     "name": "Igelkott",
     "year": 1947,
     "kmh": 130,
@@ -482,7 +482,7 @@
      "nl": "egel"
     }
    },
-   "arvid": {
+   "ove": {
     "name": "Groda",
     "year": 1950,
     "kmh": 105,
@@ -495,7 +495,7 @@
   },
   {
    "key": "goteborg",
-   "gustav": {
+   "rune": {
     "name": "Uggla",
     "year": 1962,
     "kmh": 135,
@@ -505,7 +505,7 @@
      "nl": "uil"
     }
    },
-   "arvid": {
+   "ove": {
     "name": "Lodjur",
     "year": 1967,
     "kmh": 145,
@@ -518,7 +518,7 @@
   },
   {
    "key": "gotakanal",
-   "gustav": {
+   "rune": {
     "name": "Räv",
     "year": 1965,
     "kmh": 175,
@@ -528,7 +528,7 @@
      "nl": "vos"
     }
    },
-   "arvid": {
+   "ove": {
     "name": "Mård",
     "year": 1970,
     "kmh": 165,
@@ -541,7 +541,7 @@
   },
   {
    "key": "granna",
-   "gustav": {
+   "rune": {
     "name": "Fasan",
     "year": 1973,
     "kmh": 185,
@@ -551,7 +551,7 @@
      "nl": "fazant"
     }
    },
-   "arvid": {
+   "ove": {
     "name": "Hjort",
     "year": 1978,
     "kmh": 198,
@@ -564,7 +564,7 @@
   },
   {
    "key": "osterlen",
-   "gustav": {
+   "rune": {
     "name": "Vildsvin",
     "year": 1985,
     "kmh": 210,
@@ -574,7 +574,7 @@
      "nl": "wild zwijn"
     }
    },
-   "arvid": {
+   "ove": {
     "name": "Tjäder",
     "year": 1987,
     "kmh": 205,
@@ -587,7 +587,7 @@
   },
   {
    "key": "faro",
-   "gustav": {
+   "rune": {
     "name": "Örn",
     "year": 1988,
     "kmh": 200,
@@ -597,7 +597,7 @@
      "nl": "arend"
     }
    },
-   "arvid": {
+   "ove": {
     "name": "Varg",
     "year": 1990,
     "kmh": 220,
@@ -610,7 +610,7 @@
   },
   {
    "key": "stockholm",
-   "gustav": {
+   "rune": {
     "name": "Svan",
     "year": 1992,
     "kmh": 230,
@@ -620,7 +620,7 @@
      "nl": "zwaan"
     }
    },
-   "arvid": {
+   "ove": {
     "name": "Fiskgjuse",
     "year": 1996,
     "kmh": 240,
@@ -633,7 +633,7 @@
   },
   {
    "key": "falun",
-   "gustav": {
+   "rune": {
     "name": "Gulsparv",
     "year": 1996,
     "kmh": 250,
@@ -643,7 +643,7 @@
      "nl": "geelgors"
     }
    },
-   "arvid": {
+   "ove": {
     "name": "Svala",
     "year": 1998,
     "kmh": 240,
@@ -656,7 +656,7 @@
   },
   {
    "key": "hogakusten",
-   "gustav": {
+   "rune": {
     "name": "Bäver",
     "year": 1998,
     "kmh": 210,
@@ -666,7 +666,7 @@
      "nl": "bever"
     }
    },
-   "arvid": {
+   "ove": {
     "name": "Björn",
     "year": 1999,
     "kmh": 270,
@@ -679,7 +679,7 @@
   },
   {
    "key": "arjeplog",
-   "gustav": {
+   "rune": {
     "name": "Grönfink",
     "year": 2010,
     "kmh": 220,
@@ -689,7 +689,7 @@
      "nl": "groenling"
     }
    },
-   "arvid": {
+   "ove": {
     "name": "Järv",
     "year": 2008,
     "kmh": 250,
@@ -702,7 +702,7 @@
   },
   {
    "key": "haparanda",
-   "gustav": {
+   "rune": {
     "name": "Ejder",
     "year": 2011,
     "kmh": 230,
@@ -712,7 +712,7 @@
      "nl": "eidereend"
     }
    },
-   "arvid": {
+   "ove": {
     "name": "Säl",
     "year": 2010,
     "kmh": 240,
@@ -725,7 +725,7 @@
   },
   {
    "key": "riksgransen",
-   "gustav": {
+   "rune": {
     "name": "Vessla",
     "year": 2012,
     "kmh": 250,
@@ -735,7 +735,7 @@
      "nl": "wezel"
     }
    },
-   "arvid": {
+   "ove": {
     "name": "Duvhök",
     "year": 2011,
     "kmh": 250,
@@ -761,7 +761,7 @@
   "steep": "stekenjokk",
   "flat": "faro",
   "snow": 50,
-  "arvid": 1.7,
+  "ove": 1.7,
   "cups": [
    {
     "key": "duel",

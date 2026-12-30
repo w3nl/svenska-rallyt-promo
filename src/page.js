@@ -18,12 +18,12 @@ module.exports = function page(t, all, rel, files) {
   const track = (k) => tracks.find((x) => x.key === k), F = t.facts, clock = (m) => (m < 60 ? fill(F.min, { m }) : fill(F.hour, { h: Math.floor(m / 60), m: m % 60 }));
   const known = {
     km: facts.km, crow: facts.crow.toLocaleString(t.lang === "en" ? "en-GB" : t.lang === "nl" ? "nl-NL" : "sv-SE"), slow: clock(facts.slow.minutes), fast: clock(facts.fast.minutes), slowCar: facts.slow.name, fastCar: facts.fast.name,
-    snow: facts.snow, up: track(facts.steep).up, low: track(facts.flat).up, steep: place(facts.steep), flat: place(facts.flat), arvid: num(facts.arvid)
+    snow: facts.snow, up: track(facts.steep).up, low: track(facts.flat).up, steep: place(facts.steep), flat: place(facts.flat), ove: num(facts.ove)
   };
   const most = Math.max(...facts.cups.map((c) => c.km));
 
   const driver = (who, town, c) => `<div class="driver ${who}" data-who="${who}">
-        <p class="who">${who === "gustav" ? "Gustav" : "Arvid"}, ${town}</p>
+        <p class="who">${who === "rune" ? "Rune" : "Ove"}, ${town}</p>
         <p class="plate" lang="sv"><b data-car>${c.name}</b></p>
         <p class="animal" data-animal${t.lang === "sv" ? " hidden" : ""}>${esc(t.duel.animal(c.animal[t.lang]))}</p>
         <p class="figures"><span><b data-year>${c.year}</b></span><span><b data-kmh>${c.kmh}</b> ${t.duel.top}</span><span><b data-t100>${num(c.t100)}</b> ${t.duel.to100}</span></p>
@@ -88,18 +88,18 @@ ${all.map((o) => `<link rel="alternate" hreflang="${o.lang}" href="${L.SITE + o.
   </div>
   <figure class="wrap fence">
     ${img("feud", t.story.alt, "(min-width: 1240px) 1180px, 100vw", 'loading="lazy"')}
-    <figcaption><p class="gustav"><b>Gustav</b> ${esc(t.story.gustav)}</p><p class="arvid"><b>Arvid</b> ${esc(t.story.arvid)}</p></figcaption>
+    <figcaption><p class="rune"><b>Rune</b> ${esc(t.story.rune)}</p><p class="ove"><b>Ove</b> ${esc(t.story.ove)}</p></figcaption>
   </figure>
 
   <div class="wrap duel" id="duel">
     <h3>${esc(t.duel.h)}</h3>
-    <p>${esc(fill(t.duel.p, { from: duel[0].gustav.year, to: duel.at(-1).gustav.year }))}</p>
+    <p>${esc(fill(t.duel.p, { from: duel[0].rune.year, to: duel.at(-1).rune.year }))}</p>
     <div class="versus">
-      ${driver("gustav", "Göteborg", duel[0].gustav)}
-      <figure>${img("duel-" + duel[0].key, fill(t.duel.both, { a: duel[0].gustav.name, b: duel[0].arvid.name, place: place(duel[0].key) }), "(min-width: 1240px) 1180px, 100vw", 'loading="lazy" data-pair')}<figcaption>${t.duel.stage} <b data-stage>1</b>: <b data-place>${place(duel[0].key)}</b></figcaption></figure>
-      ${driver("arvid", "Trollhättan", duel[0].arvid)}
+      ${driver("rune", "Göteborg", duel[0].rune)}
+      <figure>${img("duel-" + duel[0].key, fill(t.duel.both, { a: duel[0].rune.name, b: duel[0].ove.name, place: place(duel[0].key) }), "(min-width: 1240px) 1180px, 100vw", 'loading="lazy" data-pair')}<figcaption>${t.duel.stage} <b data-stage>1</b>: <b data-place>${place(duel[0].key)}</b></figcaption></figure>
+      ${driver("ove", "Trollhättan", duel[0].ove)}
     </div>
-    <div class="years"><span aria-hidden="true">${duel[0].gustav.year}</span><input type="range" min="1" max="${duel.length}" value="1" step="1" aria-label="${esc(t.duel.years)}"><span aria-hidden="true">${duel.at(-1).gustav.year}</span></div>
+    <div class="years"><span aria-hidden="true">${duel[0].rune.year}</span><input type="range" min="1" max="${duel.length}" value="1" step="1" aria-label="${esc(t.duel.years)}"><span aria-hidden="true">${duel.at(-1).rune.year}</span></div>
     <p class="aside">${esc(t.duel.own)}</p>
     <div class="pair wide"><figure>${img(`trip-${t.lang}`, t.duel.tripAlt, "(min-width: 900px) 760px, 100vw", 'loading="lazy"')}</figure><div><h3>${esc(t.duel.trip[0])}</h3><p>${esc(t.duel.trip[1])}</p></div></div>
   </div>
@@ -125,7 +125,7 @@ ${all.map((o) => `<link rel="alternate" hreflang="${o.lang}" href="${L.SITE + o.
     </div>
     <div class="facts">
       <h3>${esc(F.h)}</h3>
-      <ul>${["road", "pace", "snow", "steep", "arvid"].map((k) => `<li><b>${esc(fill(F[k][0], known))}</b> ${esc(fill(F[k][1], known))}</li>`).join("")}</ul>
+      <ul>${["road", "pace", "snow", "steep", "ove"].map((k) => `<li><b>${esc(fill(F[k][0], known))}</b> ${esc(fill(F[k][1], known))}</li>`).join("")}</ul>
       <h4>${esc(F.cups)}</h4>
       <dl>${facts.cups.map((c) => `<div><dt>${esc(F[c.key])}</dt><dd style="--k:${(c.km / most).toFixed(3)}"><i></i>${c.km} km</dd></div>`).join("")}</dl>
     </div>
@@ -174,7 +174,7 @@ ${all.map((o) => `<link rel="alternate" hreflang="${o.lang}" href="${L.SITE + o.
 <script id="data" type="application/json">${data({
     rel, comma: t.lang !== "en", both: t.duel.both,
     tracks: Object.fromEntries(tracks.map((x) => [x.key, [x.name, x.desc[t.lang], mood(x)]])),
-    duel: duel.map((d) => ({ key: d.key, place: place(d.key), ...Object.fromEntries(["gustav", "arvid"].map((w) => [w, { ...d[w], animal: t.duel.animal(d[w].animal[t.lang]) }])) }))
+    duel: duel.map((d) => ({ key: d.key, place: place(d.key), ...Object.fromEntries(["rune", "ove"].map((w) => [w, { ...d[w], animal: t.duel.animal(d[w].animal[t.lang]) }])) }))
   })}</script>
 <script src="${rel}js/page.js?v=${files.stamp}" defer></script>
 </body>
