@@ -2,6 +2,7 @@
 // The page's pictures of the game's own screens, in the three languages: a race, the garage, your own tracks and cars,
 // and the journey card of the neighbours' rally. The game itself draws them; tools/pictures.py makes the web pictures.
 //   GAME=../svenska-rallyt node tools/screens.js [rivals garage own trip]     (lossless, into photos/screens/, not in git)
+//   LANGS=nl        only this language, to try something
 const path = require("path"), fs = require("fs"), { spawn } = require("child_process");
 const { chromium } = require("playwright");
 const GAME = path.resolve(process.env.GAME || path.join(__dirname, "..", "..", "svenska-rallyt"));
@@ -30,7 +31,8 @@ async function show(name, { own, stage }) {
     });
     settle();
   }
-  if (name === "garage") { setLevel("varmland", true); car("Lodjur"); await arrived(20000); openGarage(); settle(0.75); }
+  if (name === "garage") { setLevel("dalarna", true); car("Varg"); await arrived(20000); openGarage(); garageTab = "look"; buildGarage(); // the looks, with the camper top it has on
+    const p = $("garagePanel"), row = p.querySelector('[data-toggle="camper"]').closest(".part"); p.scrollTop += row.getBoundingClientRect().top - p.getBoundingClientRect().top - p.clientHeight * 0.42; settle(2.35); }
   if (name === "own") {
     openOwn(); for (const x of own) if (!(await ownImport(x))) throw new Error("not imported: " + JSON.stringify(ownSay));
     setLevel(ownFiles.find((o) => o.key).key, true); car(ownFiles.find((o) => !o.key).def.name); await arrived(20000); ownSay = null; buildOwn(); $("ownPanel").scrollTop = 0; settle(0.75);
@@ -50,13 +52,13 @@ async function show(name, { own, stage }) {
     const base = `http://127.0.0.1:${PORT}/`;
     for (let n = 0; ; n++) { try { await fetch(base + "manifest.webmanifest"); break; } catch (e) { if (n > 50) throw e; await new Promise((r) => setTimeout(r, 100)); } }
     fs.mkdirSync(OUT, { recursive: true });
-    await Promise.all(["en", "nl", "sv"].map(async (lang) => {
+    await Promise.all((process.env.LANGS || "en nl sv").split(" ").map(async (lang) => {
       const page = await browser.newPage({ viewport: { width: 960, height: 540 }, deviceScaleFactor: 2, serviceWorkers: "block" }); page.setDefaultTimeout(300000);
       page.on("pageerror", (e) => console.error(lang, e.message));
       await page.goto(base + "manifest.webmanifest");
       await page.evaluate(() => {
         localStorage.setItem("rallyt-extraljus", "off"); localStorage.setItem("rallyt-intro", "1");
-        localStorage.setItem("rallyt-garage", JSON.stringify({ points: 4200, cars: { Lodjur: { engine: 1, tyres: 2, caravan: 1 } } }));
+        localStorage.setItem("rallyt-garage", JSON.stringify({ points: 4200, cars: { Varg: { engine: 1, tyres: 2, camper: 1 } } }));
         localStorage.setItem("rallyt-settings", JSON.stringify({ quality: "high", autoQuality: false, smooth: false, fps: false, narrator: false, sound: false }));
       });
       await page.goto(base + "?lang=" + lang);
