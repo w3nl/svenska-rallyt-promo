@@ -7,30 +7,32 @@ const path = require("path"), fs = require("fs"), { spawn } = require("child_pro
 const { chromium } = require("playwright");
 const GAME = path.resolve(process.env.GAME || path.join(__dirname, "..", "..", "svenska-rallyt"));
 const OUT = path.join(__dirname, "..", "photos"), PORT = +process.env.PORT || 4300 + (process.pid % 500);
+// Neither town comes first: the car nearest the camera is from Göteborg on half of the photos and from Trollhättan on the
+// other half (swap: the two change places; cars, and the pair of a stage, are written Göteborg first).
 const SHOTS = {
   smaland: { at: 0.31, cam: "front", when: 0.45 },
   varmland: { at: "bridge", lead: 2.4, cam: "front", cars: ["Svan", "Björn"], when: 0.45 },
-  jamtland: { at: 0.5, cam: "chase", cars: ["Bäver", "Järv"], when: 0.5 },
+  jamtland: { at: 0.5, cam: "chase", cars: ["Bäver", "Järv"], when: 0.5, swap: true },
   dalarna: { at: 0.35, cam: "chase", cars: ["Svan", "Björn"], when: 0.5 },
   abisko: { at: 0.1, cam: "front", cars: ["Falk", "Hermelin"], when: 0.45 },
   hogakusten: { at: "tunnel", lead: 3, cam: "portal", when: 0.45 },
-  gotland: { at: 0.218, cam: "chase", cars: ["Älg", "Varg"], when: 0.5 },
+  gotland: { at: 0.218, cam: "chase", cars: ["Älg", "Varg"], when: 0.5, swap: true },
   stekenjokk: { at: 0.774, cam: "chase", cars: ["Grönfink", "Rödhake"], when: 0.5 },
   trollhattan: { at: 0.0, cam: "side", camAt: 0.5, camOff: 7, cars: ["Hjort", "Mård"], when: 0.5 },
   goteborg: { at: 0.696, cam: "front", cars: ["Räv", "Uggla"], when: 0.5 },
   stockholm: { at: 0.004, cam: "chase", when: 0.4 },
-  osterlen: { at: 0.0075, cam: "chase", when: 0.4 },
+  osterlen: { at: 0.0075, cam: "chase", when: 0.4, swap: true },
   tannforsen: { at: 0.192, cam: "chase", cars: ["Bäver", "Järv"], when: 0.6 },
   dalsland: { at: 0.234, cam: "chase", cars: ["Grävling", "Lodjur"], when: 0.6 },
-  falun: { at: 0.551, cam: "chase", when: 0.6 },
-  torsby: { at: 0.405, cam: "side", camAt: 0.4, camOff: -8, camUp: 2.6, cars: ["Gulsparv", "Säl"], when: 0.6 },
+  falun: { at: 0.551, cam: "chase", when: 0.6, swap: true },
+  torsby: { at: 0.405, cam: "side", camAt: 0.4, camOff: -8, camUp: 2.6, cars: ["Gulsparv", "Säl"], when: 0.6, swap: true },
   bohuslan: { at: 0.384, cam: "side", camAt: 0.4, camOff: -7, camUp: 3, cars: ["Grävling", "Lodjur"], when: 0.6, wave: 1 },
   kiruna: { at: 0.2, cam: "side", camAt: 0.4, camOff: -8, camUp: 3.4, cars: ["Falk", "Hermelin"], when: 0.6 },
   oland: { at: 0.17, cam: "side", camAt: 0.45, camOff: 34, camUp: 2.5, cars: ["Älg", "Varg"], when: 0.72 },
-  roslagen: { at: 0.012, cam: "chase", cars: ["Örn", "Svala"], when: 0.5 },
-  gotakanal: { at: 0.533, cam: "chase", when: 0.5, boat: 59 },
+  roslagen: { at: 0.012, cam: "chase", cars: ["Örn", "Svala"], when: 0.5, swap: true },
+  gotakanal: { at: 0.533, cam: "chase", when: 0.5, boat: 59, swap: true },
   faro: { at: 0.553, cam: "chase", when: 0.5 },
-  haparanda: { at: 0.424, cam: "chase", when: 0.5, ship: 232 },
+  haparanda: { at: 0.424, cam: "chase", when: 0.5, ship: 232, swap: true },
   riksgransen: { at: 0.522, cam: "chase", when: 0.5 },
   granna: { at: 0.639, cam: "front", when: 0.5 },
   arjeplog: { at: 0.27, cam: "chase", when: 0.5 }
@@ -104,6 +106,7 @@ const CARAVANS = { seed: 33, level: "smaland", secs: 6, ahead: 8, side: 3.9, up:
       const rally = job.startsWith("rally/"), key = job.replace("rally/", "");
       const url = await page.evaluate(async ([key, shot, pose]) => {
         if (!shot.cars) { const k = CUPS.duel.stages.indexOf(key === "trollhattan" ? "goteborg" : key); shot.cars = [DUEL.goteborg.cars[k], DUEL.trollhattan.cars[k]]; }
+        if (shot.swap) shot.cars.reverse();
         openIntro(null, [Object.assign({ lv: key, secs: 4, cap: "intro1" }, shot)]); introReady(); await arrived(20000); await new Promise((r) => setTimeout(r, 300));
         if (shot.wave) { const u = (shot.at + 0.012) * M, w = surfSpots.reduce((b, w) => (Math.abs(w.i - u) < Math.abs(b.i - u) ? w : b)); surfTime = () => shot.wave - w.ph; }
         if (shot.ship) chanTime = () => shot.ship;

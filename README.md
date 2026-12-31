@@ -50,6 +50,7 @@ It stands on <https://rallyt.online/>; <https://w3nl.github.io/svenska-rallyt-pr
   python3 tools/pictures.py                     # the pictures for the page
   ```
 
+- **We take no side.** Göteborg and Trollhättan get as much of everything on the page, also as the car nearest the camera (`swap` in `tools/photos.js`). Only the player chooses a town.
 - As in the game: no real car brands, and no exact number of tracks or cars, since both keep growing.
 
 ## Licence
