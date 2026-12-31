@@ -14,7 +14,7 @@ const STAGE = 3; // the journey card of the fourth stage, Gränna
 
 // in the page
 async function show(name, { own, stage }) {
-  if (mode !== "menu") toMenu();
+  if (photo) closePhoto(); if (mode !== "menu") toMenu();
   // the menu's camera goes round by the clock: `turn` from the car's nose. It settles in tiny pictures, the last one is full size.
   const settle = (turn) => {
     if (turn !== undefined) { const ms = (st.h + turn + 2 * Math.PI) * 4000; performance.now = () => ms; }
@@ -23,7 +23,9 @@ async function show(name, { own, stage }) {
   };
   const car = (n) => setCar(CARS.findIndex((c) => c.name === n));
   if (name === "rivals" || name === "photo") {
-    SETTINGS.rivalCount = 5; SETTINGS.camera = "chase"; setLevel("smaland", true); car(name === "photo" ? "Lodjur" : "Varg"); await arrived(20000);
+    SETTINGS.rivalCount = 5; SETTINGS.camera = "chase"; setLevel("smaland", true); car("Lodjur"); await arrived(20000);
+    // the same race in every language; the photo's one has four cars close together
+    let x = name === "photo" ? 59 : 7; Math.random = () => ((x = (x * 16807) % 2147483647) - 1) / 2147483646;
     startRace(true); run(4 * 60);
     run(7 * 60, () => { // aim at the road a little ahead
       const i = nearest(st.x, st.z, st.idx || 0, 40), s = S[(i + 14) % M]; let d = Math.atan2(s.x - st.x, s.z - st.z) - st.h; d = Math.atan2(Math.sin(d), Math.cos(d));
