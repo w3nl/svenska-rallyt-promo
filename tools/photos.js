@@ -65,8 +65,26 @@ function pose(shot) {
   stepSight(); renderer.render(scene, camera); renderer.render(scene, camera);
 }
 
+// The caravan race, in the page: the opponents come towards the camera, their caravans behind them, and one is going over
+async function caravans({ seed, level: lv, secs, ahead, side, up, fov, tip, hit, car }) {
+  let x = seed; const chance = Math.random; Math.random = () => ((x = (x * 16807) % 2147483647) - 1) / 2147483646;
+  try {
+    if (mode !== "menu") toMenu();
+    localStorage.removeItem("rallyt-garage"); setLevel(lv, true); setCar(CARS.findIndex((c) => c.name === car)); cupBegin("caravan"); cupNext = cupRead().run; await arrived(20000);
+    beginRace(level, ["me"], ""); countdown = 0; st.running = true; pollInput = () => {}; run(Math.round(secs * 60));
+    const order = [...RIVALS].sort((a, b) => b.s - a.s), q = order[tip], v = q.van; let n = 0;
+    pushVan(q, Math.cos(v.h) * hit, -Math.sin(v.h) * hit, v.m * 11, v.x, v.z, 0); while (Math.abs(v.roll) < 0.5 && n++ < 60) run(1);
+    render(1, 1 / 60); const f = order[0], i = f.i, s = S[(i + Math.round(ahead / Math.hypot(S[i + 1].x - S[i].x, S[i + 1].z - S[i].z))) % M];
+    const X = s.x + s.nx * side, Z = s.z + s.nz * side; camera.position.set(X, heightAt(X, Z) + up, Z); camera.fov = fov; camera.updateProjectionMatrix();
+    const m = order[1]; camera.lookAt((f.x + m.x) / 2, f.y + 1.2, (f.z + m.z) / 2); camera.updateMatrixWorld(true);
+    document.querySelectorAll("#names").forEach((e) => { e.hidden = true; }); stepTreePics(); stepSight(); renderer.render(scene, camera); renderer.render(scene, camera);
+    const url = renderer.domElement.toDataURL("image/png"); toMenu(); return url;
+  } finally { Math.random = chance; }
+}
+const CARAVANS = { seed: 33, level: "smaland", secs: 6, ahead: 8, side: 3.9, up: 1.4, fov: 42, tip: 0, hit: 1, car: "Uggla" };
+
 (async () => {
-  const keys = process.argv.length > 2 ? process.argv.slice(2) : [...Object.keys(SHOTS), ...Object.keys(STAGES).map((k) => "rally/" + k)];
+  const keys = process.argv.length > 2 ? process.argv.slice(2) : [...Object.keys(SHOTS), ...Object.keys(STAGES).map((k) => "rally/" + k), "caravan"];
   const server = spawn(process.execPath, [path.join(GAME, "tools", "serve.js"), String(PORT)], { stdio: "ignore" });
   try {
     fs.mkdirSync(path.join(OUT, "rally"), { recursive: true });
@@ -79,6 +97,10 @@ function pose(shot) {
     await page.waitForFunction(() => mode === "menu" && figures && beasts, null, { timeout: 120000 });
     await page.evaluate(async () => { requestAnimationFrame = () => 0; SETTINGS.quality = "high"; applyQuality(true); Object.keys(SURFACES).forEach(surface); await arrived(20000); });
     for (const job of keys) {
+      if (job === "caravan") {
+        const url = await page.evaluate(`(${caravans})(${JSON.stringify(CARAVANS)})`);
+        fs.writeFileSync(path.join(OUT, `${job}.png`), Buffer.from(url.split(",")[1], "base64")); console.log(job); continue;
+      }
       const rally = job.startsWith("rally/"), key = job.replace("rally/", "");
       const url = await page.evaluate(async ([key, shot, pose]) => {
         if (!shot.cars) { const k = CUPS.duel.stages.indexOf(key === "trollhattan" ? "goteborg" : key); shot.cars = [DUEL.goteborg.cars[k], DUEL.trollhattan.cars[k]]; }

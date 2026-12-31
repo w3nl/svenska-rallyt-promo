@@ -45,7 +45,7 @@ const duel = box.CUPS.duel.stages.map((key, k) => ({ key, rune: car(box.DUEL.got
 // The facts under the map
 const sum = (list, f) => list.reduce((n, x) => n + f(x), 0), by = (key) => tracks.find((t) => t.key === key), RAD = Math.PI / 180;
 const long = vm.runInContext(cup.match(/CUP_LONG = (\d+)/)[1], box) / 1000; // a longer lap is driven twice in a championship
-const run = (key) => { const t = by(key); return t.km * (t.laps === 1 ? 1 : t.km > long ? 2 : t.laps); };
+const run = (key, tow) => { const t = by(key); return t.km * (t.laps === 1 ? 1 : tow || t.km > long ? 2 : t.laps); }; // (with a caravan always twice)
 const crow = ([a, b], [c, d]) => 6371 * Math.acos(Math.min(1, Math.sin(a * RAD) * Math.sin(c * RAD) + Math.cos(a * RAD) * Math.cos(c * RAD) * Math.cos((d - b) * RAD)));
 const km = sum(tracks, (t) => t.km), cars = [...box.CARS].sort((a, b) => a.kmh - b.kmh), high = [...tracks].sort((a, b) => a.up - b.up);
 const pace = (c) => ({ name: c.name, minutes: Math.round(km / c.kmh * 60) });
@@ -54,7 +54,7 @@ const facts = {
   slow: pace(cars[0]), fast: pace(cars.at(-1)), steep: high.at(-1).key, flat: high[0].key,
   snow: Math.round(sum(tracks.filter((t) => t.season === "vinter"), (t) => t.km)),
   ove: +(run("goteborg") - run("trollhattan")).toFixed(1), // so much shorter is his rally: the stage in his own town
-  cups: Object.entries(box.CUPS).map(([key, c]) => ({ key, km: Math.round(sum(c.stages, run)) }))
+  cups: Object.entries(box.CUPS).map(([key, c]) => ({ key, km: Math.round(sum(c.stages, (k) => run(k, c.tow))) }))
 };
 if (facts.ove <= 0) throw new Error("Ove's rally is no longer the shorter one: change that fact in src/texts.js");
 fs.writeFileSync(path.join(__dirname, "..", "src", "game.json"), JSON.stringify({ tracks, duel, facts }, null, 1) + "\n");

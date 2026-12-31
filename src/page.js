@@ -137,8 +137,9 @@ ${all.map((o) => `<link rel="alternate" hreflang="${o.lang}" href="${L.SITE + o.
     <h2>${esc(t.race.h)}</h2>
     <p class="lead">${esc(t.race.p)}</p>
     <div class="pair wide"><figure>${img(`rivals-${t.lang}`, t.race.rivalsAlt, "(min-width: 900px) 760px, 100vw", 'loading="lazy"')}</figure><div><h3>${esc(t.race.rivals[0])}</h3><p>${esc(t.race.rivals[1])}</p></div></div>
-    <div class="pair"><div><h3>${esc(t.race.garage[0])}</h3><p>${esc(t.race.garage[1])}</p></div><figure>${img(`garage-${t.lang}`, t.race.garageAlt, "(min-width: 900px) 640px, 100vw", 'loading="lazy"')}</figure></div>
+    <div class="pair"><div><h3>${esc(t.race.caravan[0])}</h3><p>${esc(t.race.caravan[1])}</p></div><figure>${img("caravan", t.race.caravanAlt, "(min-width: 900px) 640px, 100vw", 'loading="lazy"')}</figure></div>
     <div class="pair wide"><figure>${img(`own-${t.lang}`, t.race.ownAlt, "(min-width: 900px) 760px, 100vw", 'loading="lazy"')}</figure><div><h3>${esc(t.race.own[0])}</h3><p>${esc(t.race.own[1])}</p><p><a href="${L.EXAMPLES}">${esc(t.race.own[2])}</a></p></div></div>
+    <div class="pair"><div><h3>${esc(t.race.garage[0])}</h3><p>${esc(t.race.garage[1])}</p></div><figure>${img(`garage-${t.lang}`, t.race.garageAlt, "(min-width: 900px) 640px, 100vw", 'loading="lazy"')}</figure></div>
     <dl class="more">${t.race.more.map(([h, p]) => `<div><dt>${esc(h)}</dt><dd>${esc(p)}</dd></div>`).join("")}</dl>
   </div>
 </section>
