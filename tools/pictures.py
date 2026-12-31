@@ -25,7 +25,7 @@ hero = ROOT / "photos" / "loop" / "granna" / "0000.jpg"  # the loop's own first 
 if hero.exists():
     web(hero, "hero")
 for lang in ("en", "nl", "sv"):
-    for name in ("rivals", "garage", "own", "trip"):
+    for name in ("rivals", "garage", "own", "trip", "photo"):
         if (ROOT / "photos" / "screens" / f"{name}-{lang}.png").exists():
             web(ROOT / "photos" / "screens" / f"{name}-{lang}.png", f"{name}-{lang}")
     Image.open(SHOP / "youtube" / f"thumbnail-duel-{lang}.jpg").save(OUT / f"film-{lang}.jpg", quality=84, optimize=True)

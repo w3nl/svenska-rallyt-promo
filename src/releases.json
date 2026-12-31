@@ -1,48 +1,48 @@
 {
  "linux": {
-  "version": "1.118.0",
+  "version": "1.166.0",
   "files": [
    {
     "name": "SHA256SUMS",
-    "url": "https://github.com/w3nl/svenska-rallyt/releases/download/linux-v1.118.0/SHA256SUMS",
+    "url": "https://github.com/w3nl/svenska-rallyt/releases/download/linux-v1.166.0/SHA256SUMS",
     "size": 570
    },
    {
     "name": "svenska-rallyt-aarch64.flatpak",
-    "url": "https://github.com/w3nl/svenska-rallyt/releases/download/linux-v1.118.0/svenska-rallyt-aarch64.flatpak",
-    "size": 94034608
+    "url": "https://github.com/w3nl/svenska-rallyt/releases/download/linux-v1.166.0/svenska-rallyt-aarch64.flatpak",
+    "size": 135386424
    },
    {
     "name": "svenska-rallyt-amd64.snap",
-    "url": "https://github.com/w3nl/svenska-rallyt/releases/download/linux-v1.118.0/svenska-rallyt-amd64.snap",
-    "size": 114356224
+    "url": "https://github.com/w3nl/svenska-rallyt/releases/download/linux-v1.166.0/svenska-rallyt-amd64.snap",
+    "size": 155463680
    },
    {
     "name": "svenska-rallyt-arm64.AppImage",
-    "url": "https://github.com/w3nl/svenska-rallyt/releases/download/linux-v1.118.0/svenska-rallyt-arm64.AppImage",
-    "size": 124270920
+    "url": "https://github.com/w3nl/svenska-rallyt/releases/download/linux-v1.166.0/svenska-rallyt-arm64.AppImage",
+    "size": 165358996
    },
    {
     "name": "svenska-rallyt-arm64.snap",
-    "url": "https://github.com/w3nl/svenska-rallyt/releases/download/linux-v1.118.0/svenska-rallyt-arm64.snap",
-    "size": 109166592
+    "url": "https://github.com/w3nl/svenska-rallyt/releases/download/linux-v1.166.0/svenska-rallyt-arm64.snap",
+    "size": 150278144
    },
    {
     "name": "svenska-rallyt-x86_64.AppImage",
-    "url": "https://github.com/w3nl/svenska-rallyt/releases/download/linux-v1.118.0/svenska-rallyt-x86_64.AppImage",
-    "size": 124164094
+    "url": "https://github.com/w3nl/svenska-rallyt/releases/download/linux-v1.166.0/svenska-rallyt-x86_64.AppImage",
+    "size": 165252138
    },
    {
     "name": "svenska-rallyt-x86_64.flatpak",
-    "url": "https://github.com/w3nl/svenska-rallyt/releases/download/linux-v1.118.0/svenska-rallyt-x86_64.flatpak",
-    "size": 99212256
+    "url": "https://github.com/w3nl/svenska-rallyt/releases/download/linux-v1.166.0/svenska-rallyt-x86_64.flatpak",
+    "size": 140659584
    }
   ]
  },
  "android": {
-  "version": "1.357",
+  "version": "1.562",
   "name": "svenska-rallyt.apk",
-  "url": "https://github.com/w3nl/svenska-rallyt/releases/download/android-v1.357/svenska-rallyt.apk",
-  "size": 7387258
+  "url": "https://github.com/w3nl/svenska-rallyt/releases/download/android-v1.562/svenska-rallyt.apk",
+  "size": 49608595
  }
 }
