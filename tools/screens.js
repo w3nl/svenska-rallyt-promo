@@ -24,9 +24,9 @@ async function show(name, { own, stage }) {
   const car = (n) => setCar(CARS.findIndex((c) => c.name === n));
   if (name === "rivals" || name === "photo") {
     SETTINGS.rivalCount = 5; SETTINGS.camera = "chase"; setLevel("smaland", true); car("Lodjur"); await arrived(20000);
-    // the same race in every language; the photo's one has four cars close together
-    let x = name === "photo" ? 59 : 7; Math.random = () => ((x = (x * 16807) % 2147483647) - 1) / 2147483646;
-    startRace(true); run(4 * 60);
+    // the same race in every language; the photo's one with nobody before the camera
+    let x = name === "photo" ? 909 : 7; Math.random = () => ((x = (x * 16807) % 2147483647) - 1) / 2147483646;
+    dropRivalsAhead(); startRace(true); run(4 * 60); // (not the opponents the menu had already picked)
     run(7 * 60, () => { // aim at the road a little ahead
       const i = nearest(st.x, st.z, st.idx || 0, 40), s = S[(i + 14) % M]; let d = Math.atan2(s.x - st.x, s.z - st.z) - st.h; d = Math.atan2(Math.sin(d), Math.cos(d));
       input.steer = Math.max(-1, Math.min(1, d * 2.5)); input.gas = st.vf > 22 ? 0.4 : 1; input.brake = 0; input.hand = false;
