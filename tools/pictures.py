@@ -18,7 +18,7 @@ def web(src, name, quality=76):
 
 
 for f in sorted((ROOT / "photos").glob("*.png")):
-    web(f, "feud" if f.stem == "feud" else f"track-{f.stem}")
+    web(f, f.stem if f.stem in ("feud", "caravan") else f"track-{f.stem}")
 for f in sorted((ROOT / "photos" / "rally").glob("*.png")):
     web(f, f"duel-{f.stem}")
 hero = ROOT / "photos" / "loop" / "granna" / "0000.jpg"  # the loop's own first picture, so it starts without a jump
