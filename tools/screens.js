@@ -23,15 +23,15 @@ async function show(name, { own, stage }) {
   };
   const car = (n) => setCar(CARS.findIndex((c) => c.name === n));
   if (name === "rivals" || name === "photo") {
-    SETTINGS.rivalCount = 5; SETTINGS.camera = "chase"; setLevel("smaland", true); car("Varg"); await arrived(20000);
+    SETTINGS.rivalCount = 5; SETTINGS.camera = "chase"; setLevel("smaland", true); car(name === "photo" ? "Lodjur" : "Varg"); await arrived(20000);
     startRace(true); run(4 * 60);
     run(7 * 60, () => { // aim at the road a little ahead
       const i = nearest(st.x, st.z, st.idx || 0, 40), s = S[(i + 14) % M]; let d = Math.atan2(s.x - st.x, s.z - st.z) - st.h; d = Math.atan2(Math.sin(d), Math.cos(d));
       input.steer = Math.max(-1, Math.min(1, d * 2.5)); input.gas = st.vf > 22 ? 0.4 : 1; input.brake = 0; input.hand = false;
     });
     if (name === "photo") { // stopped, the camera low beside the road ahead of the car
-      pause(); openPhoto(); photo.fov = 34; $("photoZoom").value = photoZoom(); const s = Math.sin(st.h), c = Math.cos(st.h), at = (a, l) => [st.x + s * a + c * l, st.z + c * a - s * l], [x, z] = at(9, 5), [u, w] = at(-3, -0.6);
-      Object.assign(freeCam, { x, z, y: heightAt(x, z, st.idx) + 1.3, yaw: Math.atan2(u - x, w - z), pitch: -0.04 });
+      input.gas = input.steer = 0; pause(); openPhoto(); photo.fov = 30; $("photoZoom").value = photoZoom(); const s = Math.sin(st.h), c = Math.cos(st.h), at = (a, l) => [st.x + s * a + c * l, st.z + c * a - s * l], [x, z] = at(9, -4.6), [u, w] = at(-1, 0.6);
+      Object.assign(freeCam, { x, z, y: heightAt(x, z, st.idx) + 1.3, yaw: Math.atan2(u - x, w - z), pitch: -0.02 });
     }
     settle();
   }
